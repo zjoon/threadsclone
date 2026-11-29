@@ -10,1777 +10,821 @@
   <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet" />
 </head>
 
-<body class="bg-white">
+<body>
 
 
   <div
-    class="  fixed top-0 left-0 h-screen z-50 x-scrollbar flex flex-col pt-4 pl-10 pr-2 w-80 overflow-y-auto overflow-x-hidden firstdiv">
-    <nav>
-      <div class="x h-13 w-13 p-2 transition duration-300 cursor-pointer rounded-full hover:bg-gray-200">
+    class=" pointer-events-none lg:pointer-events-auto lg:block fixed top-0 left-0 h-screen z-50   x-scrollbar flex flex-col pt-4 pl-10 pr-2 w-80 overflow-y-scroll overflow-x-hidden firstdiv">
+
+
+    <nav class=" lg:min-h-[calc(100vh+1px)]">
+      <div
+        class="x  hidden  lg:block h-13 lg:w-13 p-2 transition duration-300 cursor-pointer rounded-full hover:bg-gray-200">
         <img src="logo.png" alt="X Logo" class="w-9 h-9" />
       </div>
 
-      <ul class="flex flex-col text-xl mt-3 cursor-pointer">
+      <ul class=" hidden lg:flex flex-col text-xl mt-3 cursor-pointer">
         <li class="w-40 p-2 duration-300 rounded-full h-13 hover:bg-gray-200 font-bold">
-          <div class="dot rounded-full bg-[#1D9BF0] h-2 w-2 absolute left-17"></div>
+          <div class=" dot rounded-full bg-[#1D9BF0] h-2 w-2 absolute left-17"></div>
           <i class="text-3xl ri-home-fill"></i>
-          &nbsp; &nbsp;Home
+          <span class="">&nbsp; &nbsp;Home</span>
         </li>
         <li class="w-40 p-2 duration-300 rounded-full hover:bg-gray-200 h-13">
           <i class="text-3xl ri-search-line"></i>
-          &nbsp; &nbsp;Explore
+          <span class="">&nbsp; &nbsp;Explore</span>
         </li>
         <li class="w-48 p-2 transition duration-300 rounded-full hover:bg-gray-200 h-13">
-          <i class="text-3xl ri-notification-4-line"></i>&nbsp;&nbsp;&nbsp;Notifications
+          <i class="text-3xl ri-notification-4-line"></i>
+          <span class="">&nbsp;&nbsp;&nbsp;Notifications</span>
         </li>
-        <li class="w-35 p-2 transition duration-300 rounded-full hover:bg-gray-200 h-13">
+        <li class=" w-35 p-2 transition duration-300 rounded-full hover:bg-gray-200 h-13">
           <i class="text-3xl ri-user-follow-line"></i>
           &nbsp; &nbsp;Follow
         </li>
         <li class="w-35 p-2 transition duration-300 rounded-full hover:bg-gray-200 h-13">
           <i class="text-3xl ri-chat-1-line"></i>
-          &nbsp; &nbsp;Chat
+          <span class="">&nbsp; &nbsp;Chat</span>
         </li>
         <li class="w-35 p-2 transition duration-300 rounded-full hover:bg-gray-200 h-13">
           <div class="dot rounded-full bg-[#1D9BF0] h-2 w-2 absolute left-19"></div>
           <i class="text-3xl ri-grok-ai-line"></i>
-          &nbsp; &nbsp;Grok
+          <span class="">&nbsp; &nbsp;Grok</span>
         </li>
-        <li class="w-35 p-2 transition duration-300 rounded-full hover:bg-gray-200 h-13">
+        <li class="  w-35 p-2 transition duration-300 rounded-full hover:bg-gray-200 h-13">
           <i class="text-3xl ri-user-line"></i>
           &nbsp; &nbsp;Profile
         </li>
-        <li class="w-35 p-2 transition duration-300 rounded-full hover:bg-gray-200 h-13">
+        <li class=" w-35 p-2 transition duration-300 rounded-full hover:bg-gray-200 h-13">
           <i class="text-3xl ri-more-line"></i>
           &nbsp; &nbsp;More
         </li>
 
         <button
-          class="h-12 mt-2 mr-40 text-lg font-bold text-white transition duration-300 bg-black rounded-full cursor-pointer w-55 hover:bg-gray-800">
+          class=" h-12 mt-2 mr-40 text-lg font-bold text-white transition duration-300 bg-black rounded-full cursor-pointer w-55 hover:bg-gray-800">
           Post
         </button>
       </ul>
+
+
       <div
-        class="flex items-center gap-1 p-4 mt-4 transition duration-300 rounded-full cursor-pointer user hover:bg-gray-200 w-60 h-14">
-        <img src="user.png" alt="X user" class="cursor-pointer w-15 h-15 rounded-3xl" />
-        <div class="userinfo">
-          <h3 class="font-bold">John Doe</h3>
-          <p class="text-gray-500">@johndoe</p>
+       id="bottom-nav"  class="pointer-events-auto fixed bottom-0 left-0 w-full bg-white border-t border-gray-200 flex lg:hidden justify-around items-center h-16  transition-opacity duration-300">
+        <!-- Floating Button Container -->
+        <div id="floating-btn" class="fixed bottom-20 right-4 cursor-pointer transition-opacity duration-300">
+
+          <div
+            class="w-14 h-14 bg-[#1D9BF0] rounded-full flex items-center justify-center shadow-lg transition duration-300 hover:bg-[#1A8CD8]">
+            <i class="text-white text-2xl ri-edit-2-line"></i>
+          </div>
+
         </div>
-        &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
-        <i class="text-3lg ri-more-line"></i>
+        <!-- Home -->
+        <li
+          class="w-12 h-12 flex items-center justify-center relative cursor-pointer text-black hover:text-black transition-colors">
+          <div class="dot rounded-full bg-[#1D9BF0] h-2 w-2 absolute top-1 right-3"></div>
+          <i class="text-3xl ri-home-fill"></i>
+        </li>
+
+        <!-- Explore -->
+        <li
+          class="w-12 h-12 flex items-center justify-center relative cursor-pointer text-black hover:text-black transition-colors">
+          <i class="text-3xl ri-search-line"></i>
+        </li>
+
+        <!-- Grok -->
+        <li
+          class="w-12 h-12 flex items-center justify-center relative cursor-pointer text-black hover:text-black transition-colors">
+          <div class="dot rounded-full bg-[#1D9BF0] h-2 w-2 absolute top-2 right-1"></div>
+          <i class="text-3xl ri-grok-ai-line"></i>
+        </li>
+
+        <!-- Notifications -->
+        <li
+          class="w-12 h-12 flex items-center justify-center relative cursor-pointer text-black hover:text-black transition-colors">
+          <i class="text-3xl ri-notification-4-line"></i>
+        </li>
+
+        <!-- Chat -->
+        <li
+          class="w-12 h-12 flex items-center justify-center relative cursor-pointer text-black hover:text-black transition-colors">
+          <i class="text-3xl ri-chat-1-line"></i>
+        </li>
+
       </div>
     </nav>
   </div>
 
- <!-- <div
-    class="  fixed     border-r-2 border-gray-200 second top-0 left-80 h-screen w-600px overflow-y-auto [&::-webkit-scrollbar]:hidden [-ms-overflow-style:none] [scrollbar-none]">
+  <div class="pill-scrollbar overaflow-y-auto overflow-x-hidden fixed inset-0 pb-16 lg:pb-0">
+    <div class="flex ml-80  ">
 
-    <div class="faf sticky top-0 z-50 flex items-center bg-white/80 backdrop-blur-md border-b border-gray-200">
 
-      <div
-        class="foryou h-14 w-65 p-7 px-10 py-4 text-center hover:bg-[#E7E7E8] cursor-pointer transition duration-300 font-bold relative flex items-center justify-center">
-        For you
-        <div class="dot h-1 w-14 bg-[#1D9BF0] absolute left-1/2 -translate-x-1/2 bottom-0 rounded-full"></div>
-      </div>
+      <div class="second absolute left-0   lg:relative shrink-0 w-140 border-r-2 border-gray-200">
 
-      <div
-        class="following h-14 w-65 p-7 px-10 py-4 text-center text-[#536471] hover:bg-[#E7E7E8] cursor-pointer transition duration-300 flex items-center justify-center">
-        Following
-      </div>
 
-      <div
-        class="plus h-14 w-10 flex items-center justify-center transition duration-300 hover:bg-[#E7E7E8] cursor-pointer">
-        <i class="ri-add-line text-xl"></i>
-      </div>
 
-    </div>
-
-    <div class="line1 h-1 w-xl bg-gray-200 absolute left-0"></div>
-
-    <div class="whatsnew  flex mt-2">
-      <img src="user.png" alt="X user"
-        class="w-15 h-15 rounded-full object-cover cursor-pointer transition duration-300 hover:brightness-75" />
-
-      <h2 class="text-[20px] font-sans text-[#536471] mt-3">
-        What's Happening?
-      </h2>
-    </div>
-    <div class="icons flex gap-1 mt-3 text-[#9db3c6] absolute left-13 text-2xl">
-
-      <div class="h-9 w-9 flex items-center justify-center cursor-pointer rounded-full
-           transition-[background-color,transform] duration-200 ease-out
-           will-change-transform transform-gpu
-           hover:bg-gray-200 hover:scale-110 group">
-        <i class="ri-image-2-line transition-colors duration-200 group-hover:text-[#697A86]"></i>
-      </div>
-
-      <div class="gif h-9 w-9 flex items-center justify-center cursor-pointer rounded-full
-           transition-[background-color,transform] duration-200 ease-out
-           will-change-transform transform-gpu
-           hover:bg-gray-200 hover:scale-110 group">
-        <i class="ri-file-gif-line transition-colors duration-200 group-hover:text-[#697A86]"></i>
-      </div>
-
-      <div class="grock h-9 w-9 flex items-center justify-center cursor-pointer rounded-full
-           transition-[background-color,transform] duration-200 ease-out
-           will-change-transform transform-gpu
-           hover:bg-gray-200 hover:scale-110 group">
-        <i class="ri-grok-ai-line transition-colors duration-200 group-hover:text-[#697A86]"></i>
-      </div>
-
-      <div class="poll h-9 w-9 flex items-center justify-center cursor-pointer rounded-full
-           transition-[background-color,transform] duration-200 ease-out
-           will-change-transform transform-gpu
-           hover:bg-gray-200 hover:scale-110 group">
-        <i class="ri-chat-poll-line transition-colors duration-200 group-hover:text-[#697A86]"></i>
-      </div>
-
-      <div class="imoji h-9 w-9 flex items-center justify-center cursor-pointer rounded-full
-           transition-[background-color,transform] duration-200 ease-out
-           will-change-transform transform-gpu
-           hover:bg-gray-200 hover:scale-110 group">
-        <i class="ri-emotion-happy-line transition-colors duration-200 group-hover:text-[#697A86]"></i>
-      </div>
-
-      <div class="schecudle h-9 w-9 flex items-center justify-center cursor-pointer rounded-full
-           transition-[background-color,transform] duration-200 ease-out
-           will-change-transform transform-gpu
-           hover:bg-gray-200 hover:scale-110 group">
-        <i class="ri-calendar-schedule-line transition-colors duration-200 group-hover:text-[#697A86]"></i>
-      </div>
-
-      <div class="loc h-9 w-9 flex items-center justify-center cursor-pointer rounded-full
-           transition-[background-color,transform] duration-200 ease-out
-           will-change-transform transform-gpu
-           hover:bg-gray-200 hover:scale-110 group">
-        <i class="ri-map-pin-line transition-colors duration-200 group-hover:text-[#697A86]"></i>
-      </div>
-
-      <div class="flag h-9 w-9 flex items-center justify-center cursor-pointer rounded-full
-           transition-[background-color,transform] duration-200 ease-out
-           will-change-transform transform-gpu
-           hover:bg-gray-200 hover:scale-110 group">
-        <i class="ri-flag-2-line transition-colors duration-200 group-hover:text-[#697A86]"></i>
-      </div>
-
-      <button class="h-10 mt-0 text-base font-bold text-white bg-[#C2C5C4] rounded-full w-19
-           absolute left-105">
-        Post
-      </button>
-    </div>
-
-    <div class="mt-15 h-1 w-xl bg-gray-200 absolute left-0"></div>
-
-    <div class="mt-15 transition duration-300 cursor-pointer user hover:bg-[#F7F7F7] w-140 min-h-103 pb-4">
-      <div class="userinfo p-3 flex gap-3 relative">
-        <img src="cnn.jpg" alt="X user"
-          class="object-cover transition duration-300 hover:brightness-90 cursor-pointer rounded-sm w-10 h-10 shrink-0" />
-
-        <div class="flex-1">
-          <div class="flex justify-between items-start w-full">
-            <div class="up flex items-center gap-1">
-              <h3 class="font-bold hover:underline">CNN</h3>
-              <i class="ri-verified-badge-fill text-[#E2B719]"></i>
-              <p class="text-gray-500 hover:underline">@CNN</p>
-              <p class="text-gray-500">. 7h</p>
-            </div>
-
-            <div class="leftsec flex items-center">
-              <div
-                class="group h-8 w-8 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
-                <i class="ri-grok-ai-line text-xl text-gray-700 transition duration-300 group-hover:text-blue-500"></i>
-              </div>
-              <div
-                class="group h-8 w-8 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
-                <i class="ri-more-line text-xl text-gray-700 transition duration-300 group-hover:text-blue-500"></i>
-              </div>
-            </div>
-          </div>
-
-          <p class="text-[15px] mt-1">
-            Lula says Flávio is a "jinx" and that the senator went to the US
-            to seek "protection"
-          </p>
-
-          <img src="cnnpic.jpg" alt="X user" class="cursor-pointer rounded-2xl w-full h-auto mt-3" />
-
-          <div class="endicons mt-3 flex items-center justify-between text-[#536470]">
-            <div class="flex items-center gap-8">
-              <div class="flex items-center text-gray-500 hover:text-blue-500 cursor-pointer transition duration-300">
-                <div
-                  class="group h-8 w-8 flex items-center justify-center rounded-full hover:bg-blue-100 transition duration-300">
-                  <i class="transition duration-300 ri-chat-1-line text-[18px]"></i>
-                </div>
-                <span class="text-[14px]">137</span>
-              </div>
-
-              <div class="flex items-center text-gray-500 hover:text-[#00BA7C] cursor-pointer transition duration-300">
-                <div
-                  class="group h-8 w-8 flex items-center justify-center rounded-full hover:bg-[#DDF0EA] transition duration-300">
-                  <i class="transition duration-300 text-[18px] ri-arrow-up-down-line"></i>
-                </div>
-                <span class="text-[14px]">43</span>
-              </div>
-
-              <div class="flex items-center text-gray-500 hover:text-[#F84C9C] cursor-pointer transition duration-300">
-                <div
-                  class="group h-8 w-8 flex items-center justify-center rounded-full hover:bg-[#F6DFEA] transition duration-300">
-                  <i class="transition duration-300 ri-heart-line text-[17px]"></i>
-                </div>
-                <span class="text-[14px]">1K</span>
-              </div>
-
-              <div class="flex items-center text-gray-500 hover:text-blue-500 cursor-pointer transition duration-300">
-                <div
-                  class="group h-8 w-8 flex items-center justify-center rounded-full hover:bg-blue-100 transition duration-300">
-                  <i class="transition duration-300 ri-bar-chart-line text-[17px]"></i>
-                </div>
-                <span class="text-[14px]">627K</span>
-              </div>
-            </div>
-
-            <div class="flex items-center gap-1">
-              <div
-                class="bookmark group h-8 w-8 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
-                <i class="transition duration-300 text-[18px] group-hover:text-blue-500 ri-bookmark-line"></i>
-              </div>
-              <div
-                class="upload group h-8 w-8 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
-                <i class="transition duration-300 text-[18px] group-hover:text-blue-500 ri-upload-2-line"></i>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div class="transition duration-300 cursor-pointer user hover:bg-[#F7F7F7] w-140 min-h-103 pb-4 ">
-      <div class="userinfo p-3 flex gap-3 relative">
-        <img src="bbc.jpg" alt="X user"
-          class="object-cover transition duration-300 hover:brightness-90 cursor-pointer rounded-sm w-10 h-10 shrink-0" />
-
-        <div class="flex-1">
-          <div class="flex justify-between items-start w-full">
-            <div class="up flex items-center gap-1">
-              <h3 class="font-bold hover:underline">BBC Breaking News</h3>
-              <i class="ri-verified-badge-fill text-[#E2B719]"></i>
-              <p class="text-gray-500 hover:underline">@BBC breaking</p>
-              <p class="text-gray-500">. 22h</p>
-            </div>
-
-            <div class="leftsec flex items-center">
-              <div
-                class="group h-8 w-8 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
-                <i class="ri-grok-ai-line text-xl text-gray-700 transition duration-300 group-hover:text-blue-500"></i>
-              </div>
-              <div
-                class="group h-8 w-8 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
-                <i class="ri-more-line text-xl text-gray-700 transition duration-300 group-hover:text-blue-500"></i>
-              </div>
-            </div>
-          </div>
-
-          <p class="text-[15px] mt-1">
-            US President Donald Trump names Stephen Miller as new White House chief of staff after Republicans suffer
-            heavy midterm losses
-          </p>
-
-          <img src="secondcnn.jpg" alt="X user" class="cursor-pointer rounded-2xl w-full h-auto mt-3" />
-
-          <div class="endicons mt-3 flex items-center justify-between text-[#536470]">
-            <div class="flex items-center gap-8">
-              <div class="flex items-center text-gray-500 hover:text-blue-500 cursor-pointer transition duration-300">
-                <div
-                  class="group h-8 w-8 flex items-center justify-center rounded-full hover:bg-blue-100 transition duration-300">
-                  <i class="transition duration-300 ri-chat-1-line text-[18px]"></i>
-                </div>
-                <span class="text-[14px]">288</span>
-              </div>
-
-              <div class="flex items-center text-gray-500 hover:text-[#00BA7C] cursor-pointer transition duration-300">
-                <div
-                  class="group h-8 w-8 flex items-center justify-center rounded-full hover:bg-[#DDF0EA] transition duration-300">
-                  <i class="transition duration-300 text-[18px] ri-arrow-up-down-line"></i>
-                </div>
-                <span class="text-[14px]">216</span>
-              </div>
-
-              <div class="flex items-center text-gray-500 hover:text-[#F84C9C] cursor-pointer transition duration-300">
-                <div
-                  class="group h-8 w-8 flex items-center justify-center rounded-full hover:bg-[#F6DFEA] transition duration-300">
-                  <i class="transition duration-300 ri-heart-line text-[17px]"></i>
-                </div>
-                <span class="text-[14px]">562</span>
-              </div>
-
-              <div class="flex items-center text-gray-500 hover:text-blue-500 cursor-pointer transition duration-300">
-                <div
-                  class="group h-8 w-8 flex items-center justify-center rounded-full hover:bg-blue-100 transition duration-300">
-                  <i class="transition duration-300 ri-bar-chart-line text-[17px]"></i>
-                </div>
-                <span class="text-[14px]">712K</span>
-              </div>
-            </div>
-
-            <div class="flex items-center gap-1">
-              <div
-                class="bookmark group h-8 w-8 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
-                <i class="transition duration-300 text-[18px] group-hover:text-blue-500 ri-bookmark-line"></i>
-              </div>
-              <div
-                class="upload group h-8 w-8 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
-                <i class="transition duration-300 text-[18px] group-hover:text-blue-500 ri-upload-2-line"></i>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div class=" transition duration-300 cursor-pointer user hover:bg-[#F7F7F7] w-140 min-h-103 pb-4">
-      <div class="userinfo p-3 flex gap-3 relative">
-        <img src="ai.jpg" alt="X user"
-          class="object-cover transition duration-300 hover:brightness-90 cursor-pointer rounded-full w-10 h-10 shrink-0" />
-
-        <div class="flex-1">
-          <div class="flex justify-between items-start w-full">
-            <div class="up flex items-center gap-1">
-              <h3 class="font-bold hover:underline">Ai Video Explorer</h3>
-              <i class="ri-verified-badge-fill text-blue-600"></i>
-              <p class="text-gray-500 hover:underline">@AiVideoEx</p>
-              <p class="text-gray-500">. 7h</p>
-            </div>
-
-            <div class="leftsec flex items-center">
-              <div
-                class="group h-8 w-8 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
-                <i class="ri-grok-ai-line text-xl text-gray-700 transition duration-300 group-hover:text-blue-500"></i>
-              </div>
-              <div
-                class="group h-8 w-8 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
-                <i class="ri-more-line text-xl text-gray-700 transition duration-300 group-hover:text-blue-500"></i>
-              </div>
-            </div>
-          </div>
-
-          <p class="text-[15px] mt-1">
-          <p> Calm Ambient — Four Seasons Drift Through a Tiny Valley </p>
-          <br>
-
-          Calm ambient slow TV: three minutes drifting through one tiny valley as spring, summer, autumn and winter pass
-          by.
-          </p>
-
-          <img src="aii.jpg" alt="X user" class="cursor-pointer rounded-2xl w-full h-auto mt-3" />
-
-          <div class="endicons mt-3 flex items-center justify-between text-[#536470]">
-            <div class="flex items-center gap-8">
-              <div class="flex items-center text-gray-500 hover:text-blue-500 cursor-pointer transition duration-300">
-                <div
-                  class="group h-8 w-8 flex items-center justify-center rounded-full hover:bg-blue-100 transition duration-300">
-                  <i class="transition duration-300 ri-chat-1-line text-[18px]"></i>
-                </div>
-                <span class="text-[14px]">17</span>
-              </div>
-
-              <div class="flex items-center text-gray-500 hover:text-[#00BA7C] cursor-pointer transition duration-300">
-                <div
-                  class="group h-8 w-8 flex items-center justify-center rounded-full hover:bg-[#DDF0EA] transition duration-300">
-                  <i class="transition duration-300 text-[18px] ri-arrow-up-down-line"></i>
-                </div>
-                <span class="text-[14px]">433</span>
-              </div>
-
-              <div class="flex items-center text-gray-500 hover:text-[#F84C9C] cursor-pointer transition duration-300">
-                <div
-                  class="group h-8 w-8 flex items-center justify-center rounded-full hover:bg-[#F6DFEA] transition duration-300">
-                  <i class="transition duration-300 ri-heart-line text-[17px]"></i>
-                </div>
-                <span class="text-[14px]">4K</span>
-              </div>
-
-              <div class="flex items-center text-gray-500 hover:text-blue-500 cursor-pointer transition duration-300">
-                <div
-                  class="group h-8 w-8 flex items-center justify-center rounded-full hover:bg-blue-100 transition duration-300">
-                  <i class="transition duration-300 ri-bar-chart-line text-[17px]"></i>
-                </div>
-                <span class="text-[14px]">67K</span>
-              </div>
-            </div>
-
-            <div class="flex items-center gap-1">
-              <div
-                class="bookmark group h-8 w-8 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
-                <i class="transition duration-300 text-[18px] group-hover:text-blue-500 ri-bookmark-line"></i>
-              </div>
-              <div
-                class="upload group h-8 w-8 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
-                <i class="transition duration-300 text-[18px] group-hover:text-blue-500 ri-upload-2-line"></i>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div class=" transition duration-300 cursor-pointer user hover:bg-[#F7F7F7] w-140 min-h-103 pb-4">
-      <div class="userinfo p-3 flex gap-3 relative">
-        <img src="ai.jpg" alt="X user"
-          class="object-cover transition duration-300 hover:brightness-90 cursor-pointer rounded-full w-10 h-10 shrink-0" />
-
-        <div class="flex-1">
-          <div class="flex justify-between items-start w-full">
-            <div class="up flex items-center gap-1">
-              <h3 class="font-bold hover:underline">Ai Video Explorer</h3>
-              <i class="ri-verified-badge-fill text-blue-600"></i>
-              <p class="text-gray-500 hover:underline">@AiVideoEx</p>
-              <p class="text-gray-500">. 7h</p>
-            </div>
-
-            <div class="leftsec flex items-center">
-              <div
-                class="group h-8 w-8 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
-                <i class="ri-grok-ai-line text-xl text-gray-700 transition duration-300 group-hover:text-blue-500"></i>
-              </div>
-              <div
-                class="group h-8 w-8 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
-                <i class="ri-more-line text-xl text-gray-700 transition duration-300 group-hover:text-blue-500"></i>
-              </div>
-            </div>
-          </div>
-
-          <p class="text-[15px] mt-1">
-          <p> Calm Ambient — Four Seasons Drift Through a Tiny Valley </p>
-          <br>
-
-          Calm ambient slow TV: three minutes drifting through one tiny valley as spring, summer, autumn and winter pass
-          by.
-          </p>
-
-          <img src="aii.jpg" alt="X user" class="cursor-pointer rounded-2xl w-full h-auto mt-3" />
-
-          <div class="endicons mt-3 flex items-center justify-between text-[#536470]">
-            <div class="flex items-center gap-8">
-              <div class="flex items-center text-gray-500 hover:text-blue-500 cursor-pointer transition duration-300">
-                <div
-                  class="group h-8 w-8 flex items-center justify-center rounded-full hover:bg-blue-100 transition duration-300">
-                  <i class="transition duration-300 ri-chat-1-line text-[18px]"></i>
-                </div>
-                <span class="text-[14px]">17</span>
-              </div>
-
-              <div class="flex items-center text-gray-500 hover:text-[#00BA7C] cursor-pointer transition duration-300">
-                <div
-                  class="group h-8 w-8 flex items-center justify-center rounded-full hover:bg-[#DDF0EA] transition duration-300">
-                  <i class="transition duration-300 text-[18px] ri-arrow-up-down-line"></i>
-                </div>
-                <span class="text-[14px]">433</span>
-              </div>
-
-              <div class="flex items-center text-gray-500 hover:text-[#F84C9C] cursor-pointer transition duration-300">
-                <div
-                  class="group h-8 w-8 flex items-center justify-center rounded-full hover:bg-[#F6DFEA] transition duration-300">
-                  <i class="transition duration-300 ri-heart-line text-[17px]"></i>
-                </div>
-                <span class="text-[14px]">4K</span>
-              </div>
-
-              <div class="flex items-center text-gray-500 hover:text-blue-500 cursor-pointer transition duration-300">
-                <div
-                  class="group h-8 w-8 flex items-center justify-center rounded-full hover:bg-blue-100 transition duration-300">
-                  <i class="transition duration-300 ri-bar-chart-line text-[17px]"></i>
-                </div>
-                <span class="text-[14px]">67K</span>
-              </div>
-            </div>
-
-            <div class="flex items-center gap-1">
-              <div
-                class="bookmark group h-8 w-8 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
-                <i class="transition duration-300 text-[18px] group-hover:text-blue-500 ri-bookmark-line"></i>
-              </div>
-              <div
-                class="upload group h-8 w-8 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
-                <i class="transition duration-300 text-[18px] group-hover:text-blue-500 ri-upload-2-line"></i>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div class="transition duration-300 cursor-pointer user hover:bg-[#F7F7F7] w-140 min-h-103 pb-4 ">
-      <div class="userinfo p-3 flex gap-3 relative">
-        <img src="bbc.jpg" alt="X user"
-          class="object-cover transition duration-300 hover:brightness-90 cursor-pointer rounded-sm w-10 h-10 shrink-0" />
-
-        <div class="flex-1">
-          <div class="flex justify-between items-start w-full">
-            <div class="up flex items-center gap-1">
-              <h3 class="font-bold hover:underline">BBC Breaking News</h3>
-              <i class="ri-verified-badge-fill text-[#E2B719]"></i>
-              <p class="text-gray-500 hover:underline">@BBC breaking</p>
-              <p class="text-gray-500">. 22h</p>
-            </div>
-
-            <div class="leftsec flex items-center">
-              <div
-                class="group h-8 w-8 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
-                <i class="ri-grok-ai-line text-xl text-gray-700 transition duration-300 group-hover:text-blue-500"></i>
-              </div>
-              <div
-                class="group h-8 w-8 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
-                <i class="ri-more-line text-xl text-gray-700 transition duration-300 group-hover:text-blue-500"></i>
-              </div>
-            </div>
-          </div>
-
-          <p class="text-[15px] mt-1">
-            US President Donald Trump names Stephen Miller as new White House chief of staff after Republicans suffer
-            heavy midterm losses
-          </p>
-
-          <img src="secondcnn.jpg" alt="X user" class="cursor-pointer rounded-2xl w-full h-auto mt-3" />
-
-          <div class="endicons mt-3 flex items-center justify-between text-[#536470]">
-            <div class="flex items-center gap-8">
-              <div class="flex items-center text-gray-500 hover:text-blue-500 cursor-pointer transition duration-300">
-                <div
-                  class="group h-8 w-8 flex items-center justify-center rounded-full hover:bg-blue-100 transition duration-300">
-                  <i class="transition duration-300 ri-chat-1-line text-[18px]"></i>
-                </div>
-                <span class="text-[14px]">288</span>
-              </div>
-
-              <div class="flex items-center text-gray-500 hover:text-[#00BA7C] cursor-pointer transition duration-300">
-                <div
-                  class="group h-8 w-8 flex items-center justify-center rounded-full hover:bg-[#DDF0EA] transition duration-300">
-                  <i class="transition duration-300 text-[18px] ri-arrow-up-down-line"></i>
-                </div>
-                <span class="text-[14px]">216</span>
-              </div>
-
-              <div class="flex items-center text-gray-500 hover:text-[#F84C9C] cursor-pointer transition duration-300">
-                <div
-                  class="group h-8 w-8 flex items-center justify-center rounded-full hover:bg-[#F6DFEA] transition duration-300">
-                  <i class="transition duration-300 ri-heart-line text-[17px]"></i>
-                </div>
-                <span class="text-[14px]">562</span>
-              </div>
-
-              <div class="flex items-center text-gray-500 hover:text-blue-500 cursor-pointer transition duration-300">
-                <div
-                  class="group h-8 w-8 flex items-center justify-center rounded-full hover:bg-blue-100 transition duration-300">
-                  <i class="transition duration-300 ri-bar-chart-line text-[17px]"></i>
-                </div>
-                <span class="text-[14px]">712K</span>
-              </div>
-            </div>
-
-            <div class="flex items-center gap-1">
-              <div
-                class="bookmark group h-8 w-8 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
-                <i class="transition duration-300 text-[18px] group-hover:text-blue-500 ri-bookmark-line"></i>
-              </div>
-              <div
-                class="upload group h-8 w-8 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
-                <i class="transition duration-300 text-[18px] group-hover:text-blue-500 ri-upload-2-line"></i>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-  </div> -->
- <!-- <div
-
-
-    class=" fixed    overflow-y-auto [&::-webkit-scrollbar]:hidden     h-screen w-600px  [-ms-overflow-style:none] scrollbar-none] third  top-2   left-230 z-10 bg-white ">
-
-  >
-    <div class="sticky top-0 z-50 bg-white py-2">
-
-      <div class="relative w-95">
-        <i class="ri-search-line absolute left-4 top-1/2 -translate-y-1/2 text-gray-500 text-lg"></i>
-
-        <input type="text" placeholder="Search" class="w-full border border-[#CFD9DE] bg-white text-gray-900 placeholder-gray-500 rounded-full py-2.5 pl-12 pr-4 
-      focus:outline-none focus:bg-white focus:border-[#1D9BF0] focus:ring-2 focus:ring-inset focus:ring-[#1D9BF0] 
-      transition duration-300 caret-[#1D9BF0]" />
-      </div>
-
-    </div>
-
-
-    <div class="premium flex flex-col gap-3  h-45 w-95 rounded-2xl border border-[#CFD9DE] p-4 mt-5">
-      <h1 class="text-[20px] font-bold">Subscribe to Premium</h1>
-      <span>Get rid of ads, see your analytics, boost your replies and unlock 20+ features.</span>
-      <button
-        class="h-9 mt-2 mr-40 text-base font-bold text-white transition duration-300 hover:bg-[#1A8CD8] rounded-full cursor-pointer w-30 bg-[#1D9BF0]">
-        Subscribe
-      </button>
-
-
-    </div>
-
-
-    <div class="todasy news flex flex-col w-95 rounded-2xl border border-[#CFD9DE] mt-5 overflow-hidden">
-
-      <div class="flex justify-between items-center w-full px-4 pt-4 pb-2">
-        <h1 class="text-[20px] font-bold">Today's News</h1>
-        <div
-          class="h-7 w-7 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-gray-200">
-          <i class="text-xl ri-close-line"></i>
-        </div>
-      </div>
-
-      <div
-        class="nivids flex flex-col gap-3 w-full px-4 py-3 hover:bg-[#F7F7F7] transition duration-300 cursor-pointer">
-        <h4 class="text-[16px] font-bold leading-tight">
-          NVIDIA Founder Jensen Huang Offers to Return as CEO Amid Probe and Staff...
-        </h4>
-
-
-
-        <div class="flex items-center gap-2">
-
-          <div class="flex -space-x-3">
-            <img src="cnn.jpg" alt="" class="w-6 h-6 rounded-full object-cover border-2 border-white">
-            <img src="ai.jpg" alt="" class="w-6 h-6 rounded-full object-cover border-2 border-white">
-            <img src="bbc.jpg" alt="" class="w-6 h-6 rounded-full object-cover border-2 border-white">
-          </div>
-          <p class="text-[13px] text-[#536471]">
-            1 day ago · News · 207.2K posts
-          </p>
-        </div>
-
-
-
-      </div>
-      <div
-        class="nivids flex flex-col gap-3 w-full px-4 py-3 hover:bg-[#F7F7F7] transition duration-300 cursor-pointer">
-        <h4 class="text-[16px] font-bold leading-tight">
-          Bilawal Bhutto Faces Hypocrisy Claims Over Sindh Province Stance
-        </h4>
-
-        <div class="flex items-center gap-2">
-
-          <div class="flex -space-x-3">
-            <img src="cnn.jpg" alt="" class="w-6 h-6 rounded-full object-cover border-2 border-white">
-            <img src="ai.jpg" alt="" class="w-6 h-6 rounded-full object-cover border-2 border-white">
-            <img src="bbc.jpg" alt="" class="w-6 h-6 rounded-full object-cover border-2 border-white">
-          </div>
-          <p class="text-[13px] text-[#536471]">
-            2 hours ago · News · 2,344 posts
-          </p>
-        </div>
-
-      </div>
-      <div
-        class="nivids flex flex-col gap-3 w-full px-4 py-3 hover:bg-[#F7F7F7] transition duration-300 cursor-pointer">
-        <h4 class="text-[16px] font-bold leading-tight">
-          Xi Jinping Personally Welcomes Trump with Grand Ceremony in Shenzhen </h4>
-        <div class="flex items-center gap-2">
-
-          <div class="flex -space-x-3">
-            <img src="cnn.jpg" alt="" class="w-6 h-6 rounded-full object-cover border-2 border-white">
-            <img src="ai.jpg" alt="" class="w-6 h-6 rounded-full object-cover border-2 border-white">
-            <img src="bbc.jpg" alt="" class="w-6 h-6 rounded-full object-cover border-2 border-white">
-          </div>
-          <p class="text-[13px] text-[#536471]">
-            1 hour ago · News · 19.2K posts
-          </p>
-        </div>
-
-      </div>
-
-    </div>
-
-    <div class="todasy news flex flex-col w-95 rounded-2xl border border-[#CFD9DE] mt-5 overflow-hidden">
-
-      <div class="flex justify-between items-center w-full px-4 pt-4 pb-2">
-        <h1 class="text-[20px] font-bold">What's happening</h1>
-
-      </div>
-
-      <div
-        class="nivids flex justify-between items-start gap-2 w-full px-4 py-3 hover:bg-[#F7F7F7] transition duration-300 cursor-pointer">
-
-        <div class="flex flex-col gap-1">
-          <p class="text-[13px] text-[#536471]">
-            Trending in Pakistan
-          </p>
-          <h4 class="text-[16px] font-bold leading-tight">
-            Ghazi Ghori
-          </h4>
-        </div>
 
         <div
-          class="group h-8 w-8 shrink-0 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
-          <i class="ri-more-line text-xl text-gray-700 transition duration-300 group-hover:text-blue-500"></i>
-        </div>
+          class="faf  transition-all duration-300 sticky top-0 z-50 bg-white flex flex-col border-b border-gray-200 lg:bg-white/80 lg:backdrop-blur-md lg:flex-row lg:items-center ">
 
-      </div>
-      <div
-        class="nivids flex justify-between items-start gap-2 w-full px-4 py-3 hover:bg-[#F7F7F7] transition duration-300 cursor-pointer">
+          <!-- MOBILE TOP SECTION (Profile, Logo, Subscribe) -->
+          <!-- justify-between se ye left, center, right chale jayenge -->
+          <div class="flex lg:hidden items-center justify-between px-4 py-3 gap-15 w-95 bg-white">
 
-        <div class="flex flex-col gap-1">
-          <p class="text-[13px] text-[#536471]">
-            Politics · Trending
-          </p>
-          <h4 class="text-[16px] font-bold leading-tight">
-            APEC
-          </h4>
-        </div>
+            <!-- Profile Picture (Left) -->
+            <img src="user.png" alt="X user" class="w-10 h-10 rounded-full object-cover cursor-pointer" />
 
-        <div
-          class="group h-8 w-8 shrink-0 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
-          <i class="ri-more-line text-xl text-gray-700 transition duration-300 group-hover:text-blue-500"></i>
-        </div>
+            <!-- X Logo (Center) -->
+            <img src="logo.png" alt="X Logo" class="ml-12 w-7 h-7 cursor-pointer" />
 
-      </div>
-      <div
-        class="nivids relative flex flex-col gap-1 w-full px-4 py-3 hover:bg-[#F7F7F7] transition duration-300 cursor-pointer">
+            <!-- Subscribe Button (Right) -->
+            <button
+              class="h-8 px-7 text-[13px] font-bold text-black border border-gray-300 rounded-full bg-white hover:bg-gray-100">
+              Subscribe
+            </button>
 
-        <p dir="ltr" class="text-[13px] text-[#536471] text-left pr-8">
-          Trending in Pakistan
-        </p>
-
-        <h4 dir="auto" class="text-[16px] font-bold leading-tight w-full text-start">
-          #فخر_قوم_ملت_فیلڈ_مارشل
-        </h4>
-
-        <div
-          class="group absolute top-2 right-2 h-8 w-8 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
-          <i class="ri-more-line text-xl text-gray-700 transition duration-300 group-hover:text-blue-500"></i>
-        </div>
-
-      </div>
-      <div
-        class="nivids relative flex flex-col gap-1 w-full px-4 py-3 hover:bg-[#F7F7F7] transition duration-300 cursor-pointer">
-
-        <p dir="ltr" class="text-[13px] text-[#536471] text-left pr-8">
-          Trending in Pakistan
-        </p>
-
-        <h4 dir="auto" class="text-[16px] font-bold leading-tight w-full text-start">
-          #فاشسٹ_حکومت_پنجاب
-        </h4>
-
-        <div
-          class="group absolute top-2 right-2 h-8 w-8 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
-          <i class="ri-more-line text-xl text-gray-700 transition duration-300 group-hover:text-blue-500"></i>
-        </div>
-
-      </div>
-      <div
-        class="nivids relative flex flex-col gap-1 w-full px-4 py-3 hover:bg-[#F7F7F7] transition duration-300 cursor-pointer">
-
-        <p dir="ltr" class="text-[13px] text-[#536471] text-left pr-8">
-          Trending in Pakistan
-        </p>
-
-        <h4 dir="auto" class="text-[16px] font-bold leading-tight w-full text-start">
-          #بلاول_پاکستان_کی_آواز
-        </h4>
-
-        <div
-          class="group absolute top-2 right-2 h-8 w-8 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
-          <i class="ri-more-line text-xl text-gray-700 transition duration-300 group-hover:text-blue-500"></i>
-        </div>
-
-      </div>
-      <div
-        class="nivids flex justify-between items-start gap-2 w-full px-4 py-3 hover:bg-[#F7F7F7] transition duration-300 cursor-pointer">
-
-
-        <p class="text-[15px] text-[#1d9bf0] ">
-          Show More
-        </p>
-
-
-      </div>
-
-    </div>
-
-
-
-
-
-
-    <div class="todasy news flex flex-col w-95 rounded-2xl border border-[#CFD9DE] mt-5 overflow-hidden">
-
-      <div class="flex justify-between items-center w-full px-4 pt-4 pb-2">
-        <h1 class="text-[20px] font-bold">Who to follow</h1>
-
-      </div>
-
-      <div
-        class="nivids flex items-center gap-3 w-full px-4 py-3 hover:bg-[#F7F7F7] transition duration-300 cursor-pointer">
-
-        <img src="cnn.jpg" alt="X user"
-          class="  transition duration-300 hover:brightness-90 cursor-pointer  w-12 h-12 rounded-full object-cover shrink-0" />
-
-        <div class="userinfo flex flex-col flex-1 min-w-0">
-          <div class="flex items-center gap-1">
-            <h3 class="font-bold text-[15px] leading-tight truncate hover:underline">CNN</h3>
-            <i class="ri-verified-badge-fill text-[#1D9BF0] text-lg leading-none shrink-0"></i>
           </div>
-          <p class="text-[15px] text-[#536471] leading-tight truncate">@cnn</p>
-        </div>
 
-        <button
-          class="shrink-0 h-8 px-4 text-[15px] font-bold text-white bg-[#0F1419] rounded-full cursor-pointer hover:bg-[#272C30] transition duration-300">
-          Follow
-        </button>
+          <!-- FOR YOU / FOLLOWING TABS (Aapka Purana Code Waisa Hi) -->
+          <div class="flex w-90 lg:w-auto items-center justify-between lg:justify-start">
+            <div
+              class="foryou flex-1 lg:flex-none lg:w-65 h-14 p-7 px-10 py-4 text-center hover:bg-[#E7E7E8] cursor-pointer transition duration-300 font-bold relative flex items-center justify-center">
+              For you
+              <div class="dot h-1 w-14 bg-[#1D9BF0] absolute left-1/2 -translate-x-1/2 bottom-0 rounded-full"></div>
+            </div>
 
-      </div>
+            <div
+              class="following flex-1 lg:flex-none lg:w-65 h-14 p-7 px-10 py-4 text-center text-[#536471] hover:bg-[#E7E7E8] cursor-pointer transition duration-300 flex items-center justify-center">
+              Following
+            </div>
 
-      <div
-        class="nivids flex items-center gap-3 w-full px-4 py-3 hover:bg-[#F7F7F7] transition duration-300 cursor-pointer">
-
-        <img src="ai.jpg" alt="X user"
-          class="  transition duration-300 hover:brightness-90 cursor-pointer  w-12 h-12 rounded-full object-cover shrink-0" />
-
-        <div class="userinfo flex flex-col flex-1 min-w-0">
-          <div class="flex items-center gap-1">
-            <h3 class="font-bold text-[15px] leading-tight truncate hover:underline">AI</h3>
-            <i class="ri-verified-badge-fill text-[#1D9BF0] text-lg leading-none shrink-0"></i>
+            <div
+              class="plus h-14 w-10 flex items-center justify-center transition duration-300 hover:bg-[#E7E7E8] cursor-pointer">
+              <i class="ri-add-line text-xl"></i>
+            </div>
           </div>
-          <p class="text-[15px] text-[#536471] leading-tight truncate">@ai</p>
+
         </div>
 
-        <button
-          class="shrink-0 h-8 px-4 text-[15px] font-bold text-white bg-[#0F1419] rounded-full cursor-pointer hover:bg-[#272C30] transition duration-300">
-          Follow
-        </button>
+        <div class="hidden whatsnew lg:flex mt-2">
+          <img src="user.png" alt="X user"
+            class="w-15 h-15 rounded-full object-cover cursor-pointer transition duration-300 hover:brightness-75" />
 
-      </div>
-
-      <div
-        class="nivids flex items-center gap-3 w-full px-4 py-3 hover:bg-[#F7F7F7] transition duration-300 cursor-pointer">
-
-        <img src="bbc.jpg" alt="X user"
-          class="  transition duration-300 hover:brightness-90 cursor-pointer  w-12 h-12 rounded-full object-cover shrink-0" />
-
-        <div class="userinfo flex flex-col flex-1 min-w-0">
-          <div class="flex items-center gap-1">
-            <h3 class="font-bold text-[15px] leading-tight truncate hover:underline">BBC</h3>
-            <i class="ri-verified-badge-fill text-[#1D9BF0] text-lg leading-none shrink-0"></i>
-          </div>
-          <p class="text-[15px] text-[#536471] leading-tight truncate">@bbc</p>
+          <h2 class="text-[20px] font-sans text-[#536471] mt-3">
+            What's Happening?
+          </h2>
         </div>
 
-        <button
-          class="shrink-0 h-8 px-4 text-[15px] font-bold text-white bg-[#0F1419] rounded-full cursor-pointer hover:bg-[#272C30] transition duration-300">
-          Follow
-        </button>
+        <div class="icons hidden lg:flex gap-1 mt-3 text-[#9db3c6] absolute left-13 text-2xl">
 
-      </div>
-
-      <div
-        class="nivids flex justify-between items-start gap-2 w-full px-4 py-3 hover:bg-[#F7F7F7] transition duration-300 cursor-pointer">
-
-
-
-
-        <p class="text-[15px] text-[#1d9bf0] ">
-          Show More
-        </p>
-
-
-      </div>
-
-
-
-    </div>
-
-    <div class="footer mt-5 h-40 flex flex-col items-start gap-2 px-4 text-[11px] text-[#536471]">
-
-      <div class="endinfo flex flex-wrap items-center gap-x-3">
-        <span class="cursor-pointer hover:underline">Terms</span>
-        <span>·</span>
-        <span class="cursor-pointer hover:underline">Privacy</span>
-        <span>·</span>
-        <span class="cursor-pointer hover:underline">Cookies</span>
-        <span>·</span>
-        <span class="cursor-pointer hover:underline">Accessibility</span>
-        <span>·</span>
-      </div>
-
-      <div class="endline flex flex-wrap items-center gap-x-3">
-        <span class="cursor-pointer hover:underline">Ads Info</span>
-        <span>·</span>
-
-        <div class="flex items-center gap-1 cursor-pointer">
-          <span class="hover:underline">More</span>
-          <span class="leading-none tracking-widest">···</span>
-        </div>
-
-        <span>© 2026 X Corp.</span>
-      </div>
-
-    </div>
-
-  </div> -->
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<!-- ONE scroll container: dono columns isi ke andar scroll hote hain -->
-<div class="custom-scroll fixed inset-0 overflow-y-scroll scrollbar-solid scrollbar-thumb-gray-300 scrollbar-track-gray-100">
-  <div class="flex ml-80">
-
-    <!-- ================= SECOND (FEED) ================= -->
-    <div class="second relative shrink-0 w-140 border-r-2 border-gray-200">
-
-      <div class="faf sticky top-0 z-50 flex items-center bg-white/80 backdrop-blur-md border-b border-gray-200">
-
-        <div
-          class="foryou h-14 w-65 p-7 px-10 py-4 text-center hover:bg-[#E7E7E8] cursor-pointer transition duration-300 font-bold relative flex items-center justify-center">
-          For you
-          <div class="dot h-1 w-14 bg-[#1D9BF0] absolute left-1/2 -translate-x-1/2 bottom-0 rounded-full"></div>
-        </div>
-
-        <div
-          class="following h-14 w-65 p-7 px-10 py-4 text-center text-[#536471] hover:bg-[#E7E7E8] cursor-pointer transition duration-300 flex items-center justify-center">
-          Following
-        </div>
-
-        <div
-          class="plus h-14 w-10 flex items-center justify-center transition duration-300 hover:bg-[#E7E7E8] cursor-pointer">
-          <i class="ri-add-line text-xl"></i>
-        </div>
-
-      </div>
-
-      <div class="line1 h-1 w-140 bg-gray-200 absolute left-0"></div>
-
-      <div class="whatsnew flex mt-2">
-        <img src="user.png" alt="X user"
-          class="w-15 h-15 rounded-full object-cover cursor-pointer transition duration-300 hover:brightness-75" />
-
-        <h2 class="text-[20px] font-sans text-[#536471] mt-3">
-          What's Happening?
-        </h2>
-      </div>
-
-      <div class="icons flex gap-1 mt-3 text-[#9db3c6] absolute left-13 text-2xl">
-
-        <div class="h-9 w-9 flex items-center justify-center cursor-pointer rounded-full
+          <div class="h-9 w-9 flex items-center justify-center cursor-pointer rounded-full
              transition-[background-color,transform] duration-200 ease-out
              will-change-transform transform-gpu
              hover:bg-gray-200 hover:scale-110 group">
-          <i class="ri-image-2-line transition-colors duration-200 group-hover:text-[#697A86]"></i>
-        </div>
+            <i class="ri-image-2-line transition-colors duration-200 group-hover:text-[#697A86]"></i>
+          </div>
 
-        <div class="gif h-9 w-9 flex items-center justify-center cursor-pointer rounded-full
+          <div class="gif h-9 w-9 flex items-center justify-center cursor-pointer rounded-full
              transition-[background-color,transform] duration-200 ease-out
              will-change-transform transform-gpu
              hover:bg-gray-200 hover:scale-110 group">
-          <i class="ri-file-gif-line transition-colors duration-200 group-hover:text-[#697A86]"></i>
-        </div>
+            <i class="ri-file-gif-line transition-colors duration-200 group-hover:text-[#697A86]"></i>
+          </div>
 
-        <div class="grock h-9 w-9 flex items-center justify-center cursor-pointer rounded-full
+          <div class="grock h-9 w-9 flex items-center justify-center cursor-pointer rounded-full
              transition-[background-color,transform] duration-200 ease-out
              will-change-transform transform-gpu
              hover:bg-gray-200 hover:scale-110 group">
-          <i class="ri-grok-ai-line transition-colors duration-200 group-hover:text-[#697A86]"></i>
-        </div>
+            <i class="ri-grok-ai-line transition-colors duration-200 group-hover:text-[#697A86]"></i>
+          </div>
 
-        <div class="poll h-9 w-9 flex items-center justify-center cursor-pointer rounded-full
+          <div class="poll h-9 w-9 flex items-center justify-center cursor-pointer rounded-full
              transition-[background-color,transform] duration-200 ease-out
              will-change-transform transform-gpu
              hover:bg-gray-200 hover:scale-110 group">
-          <i class="ri-chat-poll-line transition-colors duration-200 group-hover:text-[#697A86]"></i>
-        </div>
+            <i class="ri-chat-poll-line transition-colors duration-200 group-hover:text-[#697A86]"></i>
+          </div>
 
-        <div class="imoji h-9 w-9 flex items-center justify-center cursor-pointer rounded-full
+          <div class="imoji h-9 w-9 flex items-center justify-center cursor-pointer rounded-full
              transition-[background-color,transform] duration-200 ease-out
              will-change-transform transform-gpu
              hover:bg-gray-200 hover:scale-110 group">
-          <i class="ri-emotion-happy-line transition-colors duration-200 group-hover:text-[#697A86]"></i>
-        </div>
+            <i class="ri-emotion-happy-line transition-colors duration-200 group-hover:text-[#697A86]"></i>
+          </div>
 
-        <div class="schecudle h-9 w-9 flex items-center justify-center cursor-pointer rounded-full
+          <div class="schecudle h-9 w-9 flex items-center justify-center cursor-pointer rounded-full
              transition-[background-color,transform] duration-200 ease-out
              will-change-transform transform-gpu
              hover:bg-gray-200 hover:scale-110 group">
-          <i class="ri-calendar-schedule-line transition-colors duration-200 group-hover:text-[#697A86]"></i>
-        </div>
+            <i class="ri-calendar-schedule-line transition-colors duration-200 group-hover:text-[#697A86]"></i>
+          </div>
 
-        <div class="loc h-9 w-9 flex items-center justify-center cursor-pointer rounded-full
+          <div class="loc h-9 w-9 flex items-center justify-center cursor-pointer rounded-full
              transition-[background-color,transform] duration-200 ease-out
              will-change-transform transform-gpu
              hover:bg-gray-200 hover:scale-110 group">
-          <i class="ri-map-pin-line transition-colors duration-200 group-hover:text-[#697A86]"></i>
-        </div>
+            <i class="ri-map-pin-line transition-colors duration-200 group-hover:text-[#697A86]"></i>
+          </div>
 
-        <div class="flag h-9 w-9 flex items-center justify-center cursor-pointer rounded-full
+          <div class="flag h-9 w-9 flex items-center justify-center cursor-pointer rounded-full
              transition-[background-color,transform] duration-200 ease-out
              will-change-transform transform-gpu
              hover:bg-gray-200 hover:scale-110 group">
-          <i class="ri-flag-2-line transition-colors duration-200 group-hover:text-[#697A86]"></i>
-        </div>
+            <i class="ri-flag-2-line transition-colors duration-200 group-hover:text-[#697A86]"></i>
+          </div>
 
-        <button class="h-10 mt-0 text-base font-bold text-white bg-[#C2C5C4] rounded-full w-19
+          <button class="h-10 mt-0 text-base font-bold text-white bg-[#C2C5C4] rounded-full w-19
              absolute left-105">
-          Post
-        </button>
-      </div>
+            Post
+          </button>
+        </div>
 
-      <div class="mt-15 h-1 w-140 bg-gray-200 absolute left-0"></div>
+        <div class="hidden lg:block lg:mt-15 lg:h-1 lg:w-140 lg:bg-gray-200 lg:absolute lg:left-0"></div>
+        <!-- ===== POST 1: CNN ===== -->
+        <div
+          class="  w-40 lg:mt-15 transition duration-300 cursor-pointer user hover:bg-[#F7F7F7] lg:w-140 lg:min-h-103 pb-4 border-b border-gray-200  ">
+          <div class="userinfo p-3 flex gap-3 relative">
+            <img src="cnn.jpg" alt="X user"
+              class="object-cover transition duration-300 hover:brightness-90 cursor-pointer rounded-sm w-10 h-10 shrink-0" />
 
-      <!-- ===== POST 1: CNN ===== -->
-      <div class="mt-15 transition duration-300 cursor-pointer user hover:bg-[#F7F7F7] w-140 min-h-103 pb-4">
-        <div class="userinfo p-3 flex gap-3 relative">
-          <img src="cnn.jpg" alt="X user"
-            class="object-cover transition duration-300 hover:brightness-90 cursor-pointer rounded-sm w-10 h-10 shrink-0" />
-
-          <div class="flex-1">
-            <div class="flex justify-between items-start w-full">
-              <div class="up flex items-center gap-1">
-                <h3 class="font-bold hover:underline">CNN</h3>
-                <i class="ri-verified-badge-fill text-[#E2B719]"></i>
-                <p class="text-gray-500 hover:underline">@CNN</p>
-                <p class="text-gray-500">. 7h</p>
-              </div>
-
-              <div class="leftsec flex items-center">
-                <div
-                  class="group h-8 w-8 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
-                  <i class="ri-grok-ai-line text-xl text-gray-700 transition duration-300 group-hover:text-blue-500"></i>
+            <div class="flex-1">
+              <div class="flex justify-between items-start w-75 lg:w-full">
+                <div class="up flex items-center gap-1">
+                  <h3 class="font-bold hover:underline">CNN</h3>
+                  <i class="ri-verified-badge-fill text-[#E2B719]"></i>
+                  <p class="text-gray-500 hover:underline">@CNN</p>
+                  <p class="text-gray-500">. 7h</p>
                 </div>
-                <div
-                  class="group h-8 w-8 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
-                  <i class="ri-more-line text-xl text-gray-700 transition duration-300 group-hover:text-blue-500"></i>
-                </div>
-              </div>
-            </div>
 
-            <p class="text-[15px] mt-1">
-              Lula says Flávio is a "jinx" and that the senator went to the US
-              to seek "protection"
-            </p>
-
-            <img src="cnnpic.jpg" alt="X user" class="cursor-pointer rounded-2xl w-full h-auto mt-3" />
-
-            <div class="endicons mt-3 flex items-center justify-between text-[#536470]">
-              <div class="flex items-center gap-8">
-                <div class="flex items-center text-gray-500 hover:text-blue-500 cursor-pointer transition duration-300">
+                <div class="leftsec  flex items-center">
                   <div
-                    class="group h-8 w-8 flex items-center justify-center rounded-full hover:bg-blue-100 transition duration-300">
-                    <i class="transition duration-300 ri-chat-1-line text-[18px]"></i>
+                    class="group h-8 w-8 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
+                    <i
+                      class="ri-grok-ai-line text-xl text-gray-700 transition duration-300 group-hover:text-blue-500"></i>
                   </div>
-                  <span class="text-[14px]">137</span>
-                </div>
-
-                <div class="flex items-center text-gray-500 hover:text-[#00BA7C] cursor-pointer transition duration-300">
                   <div
-                    class="group h-8 w-8 flex items-center justify-center rounded-full hover:bg-[#DDF0EA] transition duration-300">
-                    <i class="transition duration-300 text-[18px] ri-arrow-up-down-line"></i>
+                    class="group h-8 w-8 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
+                    <i class="ri-more-line text-xl text-gray-700 transition duration-300 group-hover:text-blue-500"></i>
                   </div>
-                  <span class="text-[14px]">43</span>
-                </div>
-
-                <div class="flex items-center text-gray-500 hover:text-[#F84C9C] cursor-pointer transition duration-300">
-                  <div
-                    class="group h-8 w-8 flex items-center justify-center rounded-full hover:bg-[#F6DFEA] transition duration-300">
-                    <i class="transition duration-300 ri-heart-line text-[17px]"></i>
-                  </div>
-                  <span class="text-[14px]">1K</span>
-                </div>
-
-                <div class="flex items-center text-gray-500 hover:text-blue-500 cursor-pointer transition duration-300">
-                  <div
-                    class="group h-8 w-8 flex items-center justify-center rounded-full hover:bg-blue-100 transition duration-300">
-                    <i class="transition duration-300 ri-bar-chart-line text-[17px]"></i>
-                  </div>
-                  <span class="text-[14px]">627K</span>
                 </div>
               </div>
 
-              <div class="flex items-center gap-1">
-                <div
-                  class="bookmark group h-8 w-8 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
-                  <i class="transition duration-300 text-[18px] group-hover:text-blue-500 ri-bookmark-line"></i>
+              <p class="text-[15px] mt-1">
+                Lula says Flávio is a "jinx" and that the senator went to the US
+                to seek "protection"
+              </p>
+
+              <img src="cnnpic.jpg" alt="X user" class="cursor-pointer w-80 rounded-2xl lg:w-full h-auto mt-3" />
+
+              <div class="endicons mt-2 lg:mt-3 flex items-center justify-between text-[#536470]">
+                <div class="flex items-center gap-1 lg:gap-8">
+                  <div
+                    class="flex items-center text-gray-500 hover:text-blue-500 cursor-pointer transition duration-300">
+                    <div
+                      class="group h-8 w-8 flex items-center justify-center rounded-full hover:bg-blue-100 transition duration-300">
+                      <i class="transition duration-300 ri-chat-1-line text-[18px]"></i>
+                    </div>
+                    <span class="text-[14px]">137</span>
+                  </div>
+
+                  <div
+                    class="flex items-center text-gray-500 hover:text-[#00BA7C] cursor-pointer transition duration-300">
+                    <div
+                      class="group h-8 w-8 flex items-center justify-center rounded-full hover:bg-[#DDF0EA] transition duration-300">
+                      <i class="transition duration-300 text-[18px] ri-arrow-up-down-line"></i>
+                    </div>
+                    <span class="text-[14px]">43</span>
+                  </div>
+
+                  <div
+                    class="flex items-center text-gray-500 hover:text-[#F84C9C] cursor-pointer transition duration-300">
+                    <div
+                      class="group h-8 w-8 flex items-center justify-center rounded-full hover:bg-[#F6DFEA] transition duration-300">
+                      <i class="transition duration-300 ri-heart-line text-[17px]"></i>
+                    </div>
+                    <span class="text-[14px]">1K</span>
+                  </div>
+
+                  <div
+                    class="flex items-center text-gray-500 hover:text-blue-500 cursor-pointer transition duration-300">
+                    <div
+                      class="group h-8 w-8 flex items-center justify-center rounded-full hover:bg-blue-100 transition duration-300">
+                      <i class="transition duration-300 ri-bar-chart-line text-[17px]"></i>
+                    </div>
+                    <span class="text-[14px]">627K</span>
+                  </div>
                 </div>
-                <div
-                  class="upload group h-8 w-8 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
-                  <i class="transition duration-300 text-[18px] group-hover:text-blue-500 ri-upload-2-line"></i>
+
+                <div class="flex items-center gap-1">
+                  <div
+                    class="bookmark group h-8 w-8 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
+                    <i class="transition duration-300 text-[18px] group-hover:text-blue-500 ri-bookmark-line"></i>
+                  </div>
+                  <div
+                    class="upload group h-8 w-8 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
+                    <i class="transition duration-300 text-[18px] group-hover:text-blue-500 ri-upload-2-line"></i>
+                  </div>
                 </div>
               </div>
             </div>
           </div>
         </div>
-      </div>
 
-      <!-- ===== POST 2: BBC ===== -->
-      <div class="transition duration-300 cursor-pointer user hover:bg-[#F7F7F7] w-140 min-h-103 pb-4">
-        <div class="userinfo p-3 flex gap-3 relative">
-          <img src="bbc.jpg" alt="X user"
-            class="object-cover transition duration-300 hover:brightness-90 cursor-pointer rounded-sm w-10 h-10 shrink-0" />
+        <!-- ===== POST 2: BBC ===== -->
+        <div
+          class="transition border-b border-gray-200 duration-300 w-40 cursor-pointer user hover:bg-[#F7F7F7] lg:w-140 lg:min-h-103 pb-4">
+          <div class="userinfo p-3 flex gap-3 relative">
+            <img src="bbc.jpg" alt="X user"
+              class="object-cover transition duration-300 hover:brightness-90 cursor-pointer rounded-sm w-10 h-10 shrink-0" />
 
-          <div class="flex-1">
-            <div class="flex justify-between items-start w-full">
-              <div class="up flex items-center gap-1">
-                <h3 class="font-bold hover:underline">BBC Breaking News</h3>
-                <i class="ri-verified-badge-fill text-[#E2B719]"></i>
-                <p class="text-gray-500 hover:underline">@BBC breaking</p>
-                <p class="text-gray-500">. 22h</p>
-              </div>
+            <div class="flex-1">
+              <div class="flex justify-between items-start w-75 lg:w-full">
+                <div class="up flex items-center gap-1">
+                  <h3 class=" hidden lg:block font-bold hover:underline">BBC Breaking News</h3>
+                  <h3 class="font-bold hover:underline">BBC </h3>
 
-              <div class="leftsec flex items-center">
-                <div
-                  class="group h-8 w-8 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
-                  <i class="ri-grok-ai-line text-xl text-gray-700 transition duration-300 group-hover:text-blue-500"></i>
+                  <i class="ri-verified-badge-fill text-[#E2B719]"></i>
+                  <p class="text-gray-500 hover:underline">@BBC breaking</p>
+                  <p class="text-gray-500">. 22h</p>
                 </div>
-                <div
-                  class="group h-8 w-8 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
-                  <i class="ri-more-line text-xl text-gray-700 transition duration-300 group-hover:text-blue-500"></i>
-                </div>
-              </div>
-            </div>
 
-            <p class="text-[15px] mt-1">
-              US President Donald Trump names Stephen Miller as new White House chief of staff after Republicans suffer
-              heavy midterm losses
-            </p>
-
-            <img src="secondcnn.jpg" alt="X user" class="cursor-pointer rounded-2xl w-full h-auto mt-3" />
-
-            <div class="endicons mt-3 flex items-center justify-between text-[#536470]">
-              <div class="flex items-center gap-8">
-                <div class="flex items-center text-gray-500 hover:text-blue-500 cursor-pointer transition duration-300">
+                <div class="leftsec flex items-center">
                   <div
-                    class="group h-8 w-8 flex items-center justify-center rounded-full hover:bg-blue-100 transition duration-300">
-                    <i class="transition duration-300 ri-chat-1-line text-[18px]"></i>
+                    class="group h-8 w-8 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
+                    <i
+                      class="ri-grok-ai-line text-xl text-gray-700 transition duration-300 group-hover:text-blue-500"></i>
                   </div>
-                  <span class="text-[14px]">288</span>
-                </div>
-
-                <div class="flex items-center text-gray-500 hover:text-[#00BA7C] cursor-pointer transition duration-300">
                   <div
-                    class="group h-8 w-8 flex items-center justify-center rounded-full hover:bg-[#DDF0EA] transition duration-300">
-                    <i class="transition duration-300 text-[18px] ri-arrow-up-down-line"></i>
+                    class="group h-8 w-8 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
+                    <i class="ri-more-line text-xl text-gray-700 transition duration-300 group-hover:text-blue-500"></i>
                   </div>
-                  <span class="text-[14px]">216</span>
-                </div>
-
-                <div class="flex items-center text-gray-500 hover:text-[#F84C9C] cursor-pointer transition duration-300">
-                  <div
-                    class="group h-8 w-8 flex items-center justify-center rounded-full hover:bg-[#F6DFEA] transition duration-300">
-                    <i class="transition duration-300 ri-heart-line text-[17px]"></i>
-                  </div>
-                  <span class="text-[14px]">562</span>
-                </div>
-
-                <div class="flex items-center text-gray-500 hover:text-blue-500 cursor-pointer transition duration-300">
-                  <div
-                    class="group h-8 w-8 flex items-center justify-center rounded-full hover:bg-blue-100 transition duration-300">
-                    <i class="transition duration-300 ri-bar-chart-line text-[17px]"></i>
-                  </div>
-                  <span class="text-[14px]">712K</span>
                 </div>
               </div>
 
-              <div class="flex items-center gap-1">
-                <div
-                  class="bookmark group h-8 w-8 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
-                  <i class="transition duration-300 text-[18px] group-hover:text-blue-500 ri-bookmark-line"></i>
-                </div>
-                <div
-                  class="upload group h-8 w-8 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
-                  <i class="transition duration-300 text-[18px] group-hover:text-blue-500 ri-upload-2-line"></i>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
+              <p class="text-[15px] mt-1">
+                US President Donald Trump names Stephen Miller as new White House chief of staff after Republicans
+                suffer
+                heavy midterm losses
+              </p>
 
-      <!-- ===== POST 3: AI Video Explorer ===== -->
-      <div class="transition duration-300 cursor-pointer user hover:bg-[#F7F7F7] w-140 min-h-103 pb-4">
-        <div class="userinfo p-3 flex gap-3 relative">
-          <img src="ai.jpg" alt="X user"
-            class="object-cover transition duration-300 hover:brightness-90 cursor-pointer rounded-full w-10 h-10 shrink-0" />
+              <img src="secondcnn.jpg" alt="X user" class="cursor-pointer rounded-2xl  w-75 lg:w-full h-auto mt-3" />
 
-          <div class="flex-1">
-            <div class="flex justify-between items-start w-full">
-              <div class="up flex items-center gap-1">
-                <h3 class="font-bold hover:underline">Ai Video Explorer</h3>
-                <i class="ri-verified-badge-fill text-blue-600"></i>
-                <p class="text-gray-500 hover:underline">@AiVideoEx</p>
-                <p class="text-gray-500">. 7h</p>
-              </div>
-
-              <div class="leftsec flex items-center">
-                <div
-                  class="group h-8 w-8 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
-                  <i class="ri-grok-ai-line text-xl text-gray-700 transition duration-300 group-hover:text-blue-500"></i>
-                </div>
-                <div
-                  class="group h-8 w-8 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
-                  <i class="ri-more-line text-xl text-gray-700 transition duration-300 group-hover:text-blue-500"></i>
-                </div>
-              </div>
-            </div>
-
-            <p class="text-[15px] mt-1">
-            <p> Calm Ambient — Four Seasons Drift Through a Tiny Valley </p>
-            <br>
-
-            Calm ambient slow TV: three minutes drifting through one tiny valley as spring, summer, autumn and winter pass
-            by.
-            </p>
-
-            <img src="aii.jpg" alt="X user" class="cursor-pointer rounded-2xl w-full h-auto mt-3" />
-
-            <div class="endicons mt-3 flex items-center justify-between text-[#536470]">
-              <div class="flex items-center gap-8">
-                <div class="flex items-center text-gray-500 hover:text-blue-500 cursor-pointer transition duration-300">
+              <div class="endicons mt-2 lg:mt-3 flex items-center justify-between text-[#536470]">
+                <div class="flex items-center gap-1 lg:gap-8">
                   <div
-                    class="group h-8 w-8 flex items-center justify-center rounded-full hover:bg-blue-100 transition duration-300">
-                    <i class="transition duration-300 ri-chat-1-line text-[18px]"></i>
+                    class="flex items-center text-gray-500 hover:text-blue-500 cursor-pointer transition duration-300">
+                    <div
+                      class="group h-8 w-8 flex items-center justify-center rounded-full hover:bg-blue-100 transition duration-300">
+                      <i class="transition duration-300 ri-chat-1-line text-[18px]"></i>
+                    </div>
+                    <span class="text-[14px]">288</span>
                   </div>
-                  <span class="text-[14px]">17</span>
-                </div>
 
-                <div class="flex items-center text-gray-500 hover:text-[#00BA7C] cursor-pointer transition duration-300">
                   <div
-                    class="group h-8 w-8 flex items-center justify-center rounded-full hover:bg-[#DDF0EA] transition duration-300">
-                    <i class="transition duration-300 text-[18px] ri-arrow-up-down-line"></i>
+                    class="flex items-center text-gray-500 hover:text-[#00BA7C] cursor-pointer transition duration-300">
+                    <div
+                      class="group h-8 w-8 flex items-center justify-center rounded-full hover:bg-[#DDF0EA] transition duration-300">
+                      <i class="transition duration-300 text-[18px] ri-arrow-up-down-line"></i>
+                    </div>
+                    <span class="text-[14px]">216</span>
                   </div>
-                  <span class="text-[14px]">433</span>
-                </div>
 
-                <div class="flex items-center text-gray-500 hover:text-[#F84C9C] cursor-pointer transition duration-300">
                   <div
-                    class="group h-8 w-8 flex items-center justify-center rounded-full hover:bg-[#F6DFEA] transition duration-300">
-                    <i class="transition duration-300 ri-heart-line text-[17px]"></i>
+                    class="flex items-center text-gray-500 hover:text-[#F84C9C] cursor-pointer transition duration-300">
+                    <div
+                      class="group h-8 w-8 flex items-center justify-center rounded-full hover:bg-[#F6DFEA] transition duration-300">
+                      <i class="transition duration-300 ri-heart-line text-[17px]"></i>
+                    </div>
+                    <span class="text-[14px]">562</span>
                   </div>
-                  <span class="text-[14px]">4K</span>
-                </div>
 
-                <div class="flex items-center text-gray-500 hover:text-blue-500 cursor-pointer transition duration-300">
                   <div
-                    class="group h-8 w-8 flex items-center justify-center rounded-full hover:bg-blue-100 transition duration-300">
-                    <i class="transition duration-300 ri-bar-chart-line text-[17px]"></i>
+                    class="flex items-center text-gray-500 hover:text-blue-500 cursor-pointer transition duration-300">
+                    <div
+                      class="group h-8 w-8 flex items-center justify-center rounded-full hover:bg-blue-100 transition duration-300">
+                      <i class="transition duration-300 ri-bar-chart-line text-[17px]"></i>
+                    </div>
+                    <span class="text-[14px]">712K</span>
                   </div>
-                  <span class="text-[14px]">67K</span>
                 </div>
-              </div>
 
-              <div class="flex items-center gap-1">
-                <div
-                  class="bookmark group h-8 w-8 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
-                  <i class="transition duration-300 text-[18px] group-hover:text-blue-500 ri-bookmark-line"></i>
-                </div>
-                <div
-                  class="upload group h-8 w-8 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
-                  <i class="transition duration-300 text-[18px] group-hover:text-blue-500 ri-upload-2-line"></i>
+                <div class="flex items-center gap-1">
+                  <div
+                    class="bookmark group h-8 w-8 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
+                    <i class="transition duration-300 text-[18px] group-hover:text-blue-500 ri-bookmark-line"></i>
+                  </div>
+                  <div
+                    class="upload group h-8 w-8 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
+                    <i class="transition duration-300 text-[18px] group-hover:text-blue-500 ri-upload-2-line"></i>
+                  </div>
                 </div>
               </div>
             </div>
           </div>
         </div>
-      </div>
 
-      <!-- ===== POST 4: AI Video Explorer ===== -->
-      <div class="transition duration-300 cursor-pointer user hover:bg-[#F7F7F7] w-140 min-h-103 pb-4">
-        <div class="userinfo p-3 flex gap-3 relative">
-          <img src="ai.jpg" alt="X user"
-            class="object-cover transition duration-300 hover:brightness-90 cursor-pointer rounded-full w-10 h-10 shrink-0" />
+        <!-- ===== POST 3: AI Video Explorer ===== -->
+        <div
+          class="transition duration-300 border-b border-gray-200 cursor-pointer user hover:bg-[#F7F7F7] w-80 lg:w-140 lg:min-h-103 pb-4">
+          <div class="userinfo p-3 flex gap-3 relative">
+            <img src="ai.jpg" alt="X user"
+              class="object-cover transition duration-300 hover:brightness-90 cursor-pointer rounded-full w-10 h-10 shrink-0" />
 
-          <div class="flex-1">
-            <div class="flex justify-between items-start w-full">
-              <div class="up flex items-center gap-1">
-                <h3 class="font-bold hover:underline">Ai Video Explorer</h3>
-                <i class="ri-verified-badge-fill text-blue-600"></i>
-                <p class="text-gray-500 hover:underline">@AiVideoEx</p>
-                <p class="text-gray-500">. 7h</p>
-              </div>
-
-              <div class="leftsec flex items-center">
-                <div
-                  class="group h-8 w-8 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
-                  <i class="ri-grok-ai-line text-xl text-gray-700 transition duration-300 group-hover:text-blue-500"></i>
+            <div class="flex-1">
+              <div class="flex justify-between items-start  w-75 lg:w-full">
+                <div class="up flex items-center gap-1">
+                  <h3 class="hidden lg:block font-bold hover:underline">Ai Video Explorer</h3>
+                  <h3 class="font-bold hover:underline">Ai Video </h3>
+                  <i class="ri-verified-badge-fill text-blue-600"></i>
+                  <p class="text-gray-500 hover:underline">@AiVideoEx</p>
+                  <p class="text-gray-500">. 7h</p>
                 </div>
-                <div
-                  class="group h-8 w-8 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
-                  <i class="ri-more-line text-xl text-gray-700 transition duration-300 group-hover:text-blue-500"></i>
-                </div>
-              </div>
-            </div>
 
-            <p class="text-[15px] mt-1">
-            <p> Calm Ambient — Four Seasons Drift Through a Tiny Valley </p>
-            <br>
-
-            Calm ambient slow TV: three minutes drifting through one tiny valley as spring, summer, autumn and winter pass
-            by.
-            </p>
-
-            <img src="aii.jpg" alt="X user" class="cursor-pointer rounded-2xl w-full h-auto mt-3" />
-
-            <div class="endicons mt-3 flex items-center justify-between text-[#536470]">
-              <div class="flex items-center gap-8">
-                <div class="flex items-center text-gray-500 hover:text-blue-500 cursor-pointer transition duration-300">
+                <div class="leftsec flex items-center">
                   <div
-                    class="group h-8 w-8 flex items-center justify-center rounded-full hover:bg-blue-100 transition duration-300">
-                    <i class="transition duration-300 ri-chat-1-line text-[18px]"></i>
+                    class="group h-8 w-8 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
+                    <i
+                      class="ri-grok-ai-line text-xl text-gray-700 transition duration-300 group-hover:text-blue-500"></i>
                   </div>
-                  <span class="text-[14px]">17</span>
-                </div>
-
-                <div class="flex items-center text-gray-500 hover:text-[#00BA7C] cursor-pointer transition duration-300">
                   <div
-                    class="group h-8 w-8 flex items-center justify-center rounded-full hover:bg-[#DDF0EA] transition duration-300">
-                    <i class="transition duration-300 text-[18px] ri-arrow-up-down-line"></i>
+                    class="group h-8 w-8 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
+                    <i class="ri-more-line text-xl text-gray-700 transition duration-300 group-hover:text-blue-500"></i>
                   </div>
-                  <span class="text-[14px]">433</span>
-                </div>
-
-                <div class="flex items-center text-gray-500 hover:text-[#F84C9C] cursor-pointer transition duration-300">
-                  <div
-                    class="group h-8 w-8 flex items-center justify-center rounded-full hover:bg-[#F6DFEA] transition duration-300">
-                    <i class="transition duration-300 ri-heart-line text-[17px]"></i>
-                  </div>
-                  <span class="text-[14px]">4K</span>
-                </div>
-
-                <div class="flex items-center text-gray-500 hover:text-blue-500 cursor-pointer transition duration-300">
-                  <div
-                    class="group h-8 w-8 flex items-center justify-center rounded-full hover:bg-blue-100 transition duration-300">
-                    <i class="transition duration-300 ri-bar-chart-line text-[17px]"></i>
-                  </div>
-                  <span class="text-[14px]">67K</span>
                 </div>
               </div>
 
-              <div class="flex items-center gap-1">
-                <div
-                  class="bookmark group h-8 w-8 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
-                  <i class="transition duration-300 text-[18px] group-hover:text-blue-500 ri-bookmark-line"></i>
-                </div>
-                <div
-                  class="upload group h-8 w-8 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
-                  <i class="transition duration-300 text-[18px] group-hover:text-blue-500 ri-upload-2-line"></i>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
+              <p class="text-[15px] mt-1">
+              <p> Calm Ambient — Four Seasons Drift Through a Tiny Valley </p>
+              <br>
 
-      <!-- ===== POST 5: BBC ===== -->
-      <div class="transition duration-300 cursor-pointer user hover:bg-[#F7F7F7] w-140 min-h-103 pb-4">
-        <div class="userinfo p-3 flex gap-3 relative">
-          <img src="bbc.jpg" alt="X user"
-            class="object-cover transition duration-300 hover:brightness-90 cursor-pointer rounded-sm w-10 h-10 shrink-0" />
+              Calm ambient slow TV: three minutes drifting through one tiny valley as spring, summer, autumn and winter
+              pass
+              by.
+              </p>
 
-          <div class="flex-1">
-            <div class="flex justify-between items-start w-full">
-              <div class="up flex items-center gap-1">
-                <h3 class="font-bold hover:underline">BBC Breaking News</h3>
-                <i class="ri-verified-badge-fill text-[#E2B719]"></i>
-                <p class="text-gray-500 hover:underline">@BBC breaking</p>
-                <p class="text-gray-500">. 22h</p>
-              </div>
+              <img src="aii.jpg" alt="X user" class="cursor-pointer rounded-2xl w-full h-auto mt-3" />
 
-              <div class="leftsec flex items-center">
-                <div
-                  class="group h-8 w-8 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
-                  <i class="ri-grok-ai-line text-xl text-gray-700 transition duration-300 group-hover:text-blue-500"></i>
-                </div>
-                <div
-                  class="group h-8 w-8 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
-                  <i class="ri-more-line text-xl text-gray-700 transition duration-300 group-hover:text-blue-500"></i>
-                </div>
-              </div>
-            </div>
-
-            <p class="text-[15px] mt-1">
-              US President Donald Trump names Stephen Miller as new White House chief of staff after Republicans suffer
-              heavy midterm losses
-            </p>
-
-            <img src="secondcnn.jpg" alt="X user" class="cursor-pointer rounded-2xl w-full h-auto mt-3" />
-
-            <div class="endicons mt-3 flex items-center justify-between text-[#536470]">
-              <div class="flex items-center gap-8">
-                <div class="flex items-center text-gray-500 hover:text-blue-500 cursor-pointer transition duration-300">
+              <div class="endicons mt-2 lg:mt-3 flex items-center justify-between text-[#536470]">
+                <div class="flex items-center gap-1 lg:gap-8">
                   <div
-                    class="group h-8 w-8 flex items-center justify-center rounded-full hover:bg-blue-100 transition duration-300">
-                    <i class="transition duration-300 ri-chat-1-line text-[18px]"></i>
+                    class="flex items-center text-gray-500 hover:text-blue-500 cursor-pointer transition duration-300">
+                    <div
+                      class="group h-8 w-8 flex items-center justify-center rounded-full hover:bg-blue-100 transition duration-300">
+                      <i class="transition duration-300 ri-chat-1-line text-[18px]"></i>
+                    </div>
+                    <span class="text-[14px]">17</span>
                   </div>
-                  <span class="text-[14px]">288</span>
-                </div>
 
-                <div class="flex items-center text-gray-500 hover:text-[#00BA7C] cursor-pointer transition duration-300">
                   <div
-                    class="group h-8 w-8 flex items-center justify-center rounded-full hover:bg-[#DDF0EA] transition duration-300">
-                    <i class="transition duration-300 text-[18px] ri-arrow-up-down-line"></i>
+                    class="flex items-center text-gray-500 hover:text-[#00BA7C] cursor-pointer transition duration-300">
+                    <div
+                      class="group h-8 w-8 flex items-center justify-center rounded-full hover:bg-[#DDF0EA] transition duration-300">
+                      <i class="transition duration-300 text-[18px] ri-arrow-up-down-line"></i>
+                    </div>
+                    <span class="text-[14px]">433</span>
                   </div>
-                  <span class="text-[14px]">216</span>
-                </div>
 
-                <div class="flex items-center text-gray-500 hover:text-[#F84C9C] cursor-pointer transition duration-300">
                   <div
-                    class="group h-8 w-8 flex items-center justify-center rounded-full hover:bg-[#F6DFEA] transition duration-300">
-                    <i class="transition duration-300 ri-heart-line text-[17px]"></i>
+                    class="flex items-center text-gray-500 hover:text-[#F84C9C] cursor-pointer transition duration-300">
+                    <div
+                      class="group h-8 w-8 flex items-center justify-center rounded-full hover:bg-[#F6DFEA] transition duration-300">
+                      <i class="transition duration-300 ri-heart-line text-[17px]"></i>
+                    </div>
+                    <span class="text-[14px]">4K</span>
                   </div>
-                  <span class="text-[14px]">562</span>
-                </div>
 
-                <div class="flex items-center text-gray-500 hover:text-blue-500 cursor-pointer transition duration-300">
                   <div
-                    class="group h-8 w-8 flex items-center justify-center rounded-full hover:bg-blue-100 transition duration-300">
-                    <i class="transition duration-300 ri-bar-chart-line text-[17px]"></i>
+                    class="flex items-center text-gray-500 hover:text-blue-500 cursor-pointer transition duration-300">
+                    <div
+                      class="group h-8 w-8 flex items-center justify-center rounded-full hover:bg-blue-100 transition duration-300">
+                      <i class="transition duration-300 ri-bar-chart-line text-[17px]"></i>
+                    </div>
+                    <span class="text-[14px]">67K</span>
                   </div>
-                  <span class="text-[14px]">712K</span>
                 </div>
-              </div>
 
-              <div class="flex items-center gap-1">
-                <div
-                  class="bookmark group h-8 w-8 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
-                  <i class="transition duration-300 text-[18px] group-hover:text-blue-500 ri-bookmark-line"></i>
-                </div>
-                <div
-                  class="upload group h-8 w-8 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
-                  <i class="transition duration-300 text-[18px] group-hover:text-blue-500 ri-upload-2-line"></i>
+                <div class="flex items-center gap-1">
+                  <div
+                    class="bookmark group h-8 w-8 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
+                    <i class="transition duration-300 text-[18px] group-hover:text-blue-500 ri-bookmark-line"></i>
+                  </div>
+                  <div
+                    class="upload group h-8 w-8 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
+                    <i class="transition duration-300 text-[18px] group-hover:text-blue-500 ri-upload-2-line"></i>
+                  </div>
                 </div>
               </div>
             </div>
           </div>
         </div>
+
+
+
+
+
+
+
+
+
       </div>
 
-    </div>
-    <!-- ================= /SECOND ================= -->
+      <div class="third  hidden lg:block sticky top-[calc(100vh-1650px)] self-start shrink-0 ml-10 pt-2 bg-white">
 
+        <!-- Sticky search -->
+        <div class="sticky top-0 z-50 bg-white py-2">
 
-    <!-- ================= THIRD (SIDEBAR) ================= -->
-    <!-- FIX: top-[calc(100vh-1650px)] => sidebar apne end par ruk jata hai -->
-    <div class="third sticky top-[calc(100vh-1650px)] self-start shrink-0 ml-10 pt-2 bg-white">
+          <div class="relative w-95">
+            <i class="ri-search-line absolute left-4 top-1/2 -translate-y-1/2 text-gray-500 text-lg"></i>
 
-      <!-- Sticky search -->
-      <div class="sticky top-0 z-50 bg-white py-2">
-
-        <div class="relative w-95">
-          <i class="ri-search-line absolute left-4 top-1/2 -translate-y-1/2 text-gray-500 text-lg"></i>
-
-          <input type="text" placeholder="Search" class="w-full border border-[#CFD9DE] bg-white text-gray-900 placeholder-gray-500 rounded-full py-2.5 pl-12 pr-4 
+            <input type="text" placeholder="Search" class="w-full border border-[#CFD9DE] bg-white text-gray-900 placeholder-gray-500 rounded-full py-2.5 pl-12 pr-4 
         focus:outline-none focus:bg-white focus:border-[#1D9BF0] focus:ring-2 focus:ring-inset focus:ring-[#1D9BF0] 
         transition duration-300 caret-[#1D9BF0]" />
+          </div>
+
         </div>
 
-      </div>
-
-      <div class="premium flex flex-col gap-3 h-45 w-95 rounded-2xl border border-[#CFD9DE] p-4 mt-5">
-        <h1 class="text-[20px] font-bold">Subscribe to Premium</h1>
-        <span>Get rid of ads, see your analytics, boost your replies and unlock 20+ features.</span>
-        <button
-          class="h-9 mt-2 mr-40 text-base font-bold text-white transition duration-300 hover:bg-[#1A8CD8] rounded-full cursor-pointer w-30 bg-[#1D9BF0]">
-          Subscribe
-        </button>
-      </div>
+        <div class="premium flex flex-col gap-3 h-45 w-95 rounded-2xl border border-[#CFD9DE] p-4 mt-5">
+          <h1 class="text-[20px] font-bold">Subscribe to Premium</h1>
+          <span>Get rid of ads, see your analytics, boost your replies and unlock 20+ features.</span>
+          <button
+            class="h-9 mt-2 mr-40 text-base font-bold text-white transition duration-300 hover:bg-[#1A8CD8] rounded-full cursor-pointer w-30 bg-[#1D9BF0] items-center justify-center">
+            Subscribe
+          </button>
+        </div>
 
 
-      <!-- Today's News -->
-      <div class="todasy news flex flex-col w-95 rounded-2xl border border-[#CFD9DE] mt-5 overflow-hidden">
+        <!-- Today's News -->
+        <div class="todasy news flex flex-col w-95 rounded-2xl border border-[#CFD9DE] mt-5 overflow-hidden">
 
-        <div class="flex justify-between items-center w-full px-4 pt-4 pb-2">
-          <h1 class="text-[20px] font-bold">Today's News</h1>
+          <div class="flex justify-between items-center w-full px-4 pt-4 pb-2">
+            <h1 class="text-[20px] font-bold">Today's News</h1>
+            <div
+              class="h-7 w-7 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-gray-200">
+              <i class="text-xl ri-close-line"></i>
+            </div>
+          </div>
+
           <div
-            class="h-7 w-7 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-gray-200">
-            <i class="text-xl ri-close-line"></i>
-          </div>
-        </div>
+            class="nivids flex flex-col gap-3 w-full px-4 py-3 hover:bg-[#F7F7F7] transition duration-300 cursor-pointer">
+            <h4 class="text-[16px] font-bold leading-tight">
+              NVIDIA Founder Jensen Huang Offers to Return as CEO Amid Probe and Staff...
+            </h4>
 
-        <div
-          class="nivids flex flex-col gap-3 w-full px-4 py-3 hover:bg-[#F7F7F7] transition duration-300 cursor-pointer">
-          <h4 class="text-[16px] font-bold leading-tight">
-            NVIDIA Founder Jensen Huang Offers to Return as CEO Amid Probe and Staff...
-          </h4>
-
-          <div class="flex items-center gap-2">
-            <div class="flex -space-x-3">
-              <img src="cnn.jpg" alt="" class="w-6 h-6 rounded-full object-cover border-2 border-white">
-              <img src="ai.jpg" alt="" class="w-6 h-6 rounded-full object-cover border-2 border-white">
-              <img src="bbc.jpg" alt="" class="w-6 h-6 rounded-full object-cover border-2 border-white">
+            <div class="flex items-center gap-2">
+              <div class="flex -space-x-3">
+                <img src="cnn.jpg" alt="" class="w-6 h-6 rounded-full object-cover border-2 border-white">
+                <img src="ai.jpg" alt="" class="w-6 h-6 rounded-full object-cover border-2 border-white">
+                <img src="bbc.jpg" alt="" class="w-6 h-6 rounded-full object-cover border-2 border-white">
+              </div>
+              <p class="text-[13px] text-[#536471]">
+                1 day ago · News · 207.2K posts
+              </p>
             </div>
-            <p class="text-[13px] text-[#536471]">
-              1 day ago · News · 207.2K posts
-            </p>
           </div>
-        </div>
 
-        <div
-          class="nivids flex flex-col gap-3 w-full px-4 py-3 hover:bg-[#F7F7F7] transition duration-300 cursor-pointer">
-          <h4 class="text-[16px] font-bold leading-tight">
-            Bilawal Bhutto Faces Hypocrisy Claims Over Sindh Province Stance
-          </h4>
+          <div
+            class="nivids flex flex-col gap-3 w-full px-4 py-3 hover:bg-[#F7F7F7] transition duration-300 cursor-pointer">
+            <h4 class="text-[16px] font-bold leading-tight">
+              Bilawal Bhutto Faces Hypocrisy Claims Over Sindh Province Stance
+            </h4>
 
-          <div class="flex items-center gap-2">
-            <div class="flex -space-x-3">
-              <img src="cnn.jpg" alt="" class="w-6 h-6 rounded-full object-cover border-2 border-white">
-              <img src="ai.jpg" alt="" class="w-6 h-6 rounded-full object-cover border-2 border-white">
-              <img src="bbc.jpg" alt="" class="w-6 h-6 rounded-full object-cover border-2 border-white">
+            <div class="flex items-center gap-2">
+              <div class="flex -space-x-3">
+                <img src="cnn.jpg" alt="" class="w-6 h-6 rounded-full object-cover border-2 border-white">
+                <img src="ai.jpg" alt="" class="w-6 h-6 rounded-full object-cover border-2 border-white">
+                <img src="bbc.jpg" alt="" class="w-6 h-6 rounded-full object-cover border-2 border-white">
+              </div>
+              <p class="text-[13px] text-[#536471]">
+                2 hours ago · News · 2,344 posts
+              </p>
             </div>
-            <p class="text-[13px] text-[#536471]">
-              2 hours ago · News · 2,344 posts
-            </p>
           </div>
-        </div>
 
-        <div
-          class="nivids flex flex-col gap-3 w-full px-4 py-3 hover:bg-[#F7F7F7] transition duration-300 cursor-pointer">
-          <h4 class="text-[16px] font-bold leading-tight">
-            Xi Jinping Personally Welcomes Trump with Grand Ceremony in Shenzhen </h4>
-          <div class="flex items-center gap-2">
-            <div class="flex -space-x-3">
-              <img src="cnn.jpg" alt="" class="w-6 h-6 rounded-full object-cover border-2 border-white">
-              <img src="ai.jpg" alt="" class="w-6 h-6 rounded-full object-cover border-2 border-white">
-              <img src="bbc.jpg" alt="" class="w-6 h-6 rounded-full object-cover border-2 border-white">
+          <div
+            class="nivids flex flex-col gap-3 w-full px-4 py-3 hover:bg-[#F7F7F7] transition duration-300 cursor-pointer">
+            <h4 class="text-[16px] font-bold leading-tight">
+              Xi Jinping Personally Welcomes Trump with Grand Ceremony in Shenzhen </h4>
+            <div class="flex items-center gap-2">
+              <div class="flex -space-x-3">
+                <img src="cnn.jpg" alt="" class="w-6 h-6 rounded-full object-cover border-2 border-white">
+                <img src="ai.jpg" alt="" class="w-6 h-6 rounded-full object-cover border-2 border-white">
+                <img src="bbc.jpg" alt="" class="w-6 h-6 rounded-full object-cover border-2 border-white">
+              </div>
+              <p class="text-[13px] text-[#536471]">
+                1 hour ago · News · 19.2K posts
+              </p>
             </div>
-            <p class="text-[13px] text-[#536471]">
-              1 hour ago · News · 19.2K posts
-            </p>
           </div>
+
         </div>
 
-      </div>
+        <!-- What's happening -->
+        <div class="todasy news flex flex-col w-95 rounded-2xl border border-[#CFD9DE] mt-5 overflow-hidden">
 
-      <!-- What's happening -->
-      <div class="todasy news flex flex-col w-95 rounded-2xl border border-[#CFD9DE] mt-5 overflow-hidden">
+          <div class="flex justify-between items-center w-full px-4 pt-4 pb-2">
+            <h1 class="text-[20px] font-bold">What's happening</h1>
+          </div>
 
-        <div class="flex justify-between items-center w-full px-4 pt-4 pb-2">
-          <h1 class="text-[20px] font-bold">What's happening</h1>
-        </div>
+          <div
+            class="nivids flex justify-between items-start gap-2 w-full px-4 py-3 hover:bg-[#F7F7F7] transition duration-300 cursor-pointer">
+            <div class="flex flex-col gap-1">
+              <p class="text-[13px] text-[#536471]">
+                Trending in Pakistan
+              </p>
+              <h4 class="text-[16px] font-bold leading-tight">
+                Ghazi Ghori
+              </h4>
+            </div>
 
-        <div
-          class="nivids flex justify-between items-start gap-2 w-full px-4 py-3 hover:bg-[#F7F7F7] transition duration-300 cursor-pointer">
-          <div class="flex flex-col gap-1">
-            <p class="text-[13px] text-[#536471]">
+            <div
+              class="group h-8 w-8 shrink-0 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
+              <i class="ri-more-line text-xl text-gray-700 transition duration-300 group-hover:text-blue-500"></i>
+            </div>
+          </div>
+
+          <div
+            class="nivids flex justify-between items-start gap-2 w-full px-4 py-3 hover:bg-[#F7F7F7] transition duration-300 cursor-pointer">
+            <div class="flex flex-col gap-1">
+              <p class="text-[13px] text-[#536471]">
+                Politics · Trending
+              </p>
+              <h4 class="text-[16px] font-bold leading-tight">
+                APEC
+              </h4>
+            </div>
+
+            <div
+              class="group h-8 w-8 shrink-0 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
+              <i class="ri-more-line text-xl text-gray-700 transition duration-300 group-hover:text-blue-500"></i>
+            </div>
+          </div>
+
+          <div
+            class="nivids relative flex flex-col gap-1 w-full px-4 py-3 hover:bg-[#F7F7F7] transition duration-300 cursor-pointer">
+            <p dir="ltr" class="text-[13px] text-[#536471] text-left pr-8">
               Trending in Pakistan
             </p>
-            <h4 class="text-[16px] font-bold leading-tight">
-              Ghazi Ghori
+
+            <h4 dir="auto" class="text-[16px] font-bold leading-tight w-full text-start">
+              #فخر_قوم_ملت_فیلڈ_مارشل
             </h4>
+
+            <div
+              class="group absolute top-2 right-2 h-8 w-8 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
+              <i class="ri-more-line text-xl text-gray-700 transition duration-300 group-hover:text-blue-500"></i>
+            </div>
           </div>
 
           <div
-            class="group h-8 w-8 shrink-0 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
-            <i class="ri-more-line text-xl text-gray-700 transition duration-300 group-hover:text-blue-500"></i>
-          </div>
-        </div>
-
-        <div
-          class="nivids flex justify-between items-start gap-2 w-full px-4 py-3 hover:bg-[#F7F7F7] transition duration-300 cursor-pointer">
-          <div class="flex flex-col gap-1">
-            <p class="text-[13px] text-[#536471]">
-              Politics · Trending
+            class="nivids relative flex flex-col gap-1 w-full px-4 py-3 hover:bg-[#F7F7F7] transition duration-300 cursor-pointer">
+            <p dir="ltr" class="text-[13px] text-[#536471] text-left pr-8">
+              Trending in Pakistan
             </p>
-            <h4 class="text-[16px] font-bold leading-tight">
-              APEC
+
+            <h4 dir="auto" class="text-[16px] font-bold leading-tight w-full text-start">
+              #فاشسٹ_حکومت_پنجاب
             </h4>
+
+            <div
+              class="group absolute top-2 right-2 h-8 w-8 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
+              <i class="ri-more-line text-xl text-gray-700 transition duration-300 group-hover:text-blue-500"></i>
+            </div>
           </div>
 
           <div
-            class="group h-8 w-8 shrink-0 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
-            <i class="ri-more-line text-xl text-gray-700 transition duration-300 group-hover:text-blue-500"></i>
+            class="nivids relative flex flex-col gap-1 w-full px-4 py-3 hover:bg-[#F7F7F7] transition duration-300 cursor-pointer">
+            <p dir="ltr" class="text-[13px] text-[#536471] text-left pr-8">
+              Trending in Pakistan
+            </p>
+
+            <h4 dir="auto" class="text-[16px] font-bold leading-tight w-full text-start">
+              #بلاول_پاکستان_کی_آواز
+            </h4>
+
+            <div
+              class="group absolute top-2 right-2 h-8 w-8 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
+              <i class="ri-more-line text-xl text-gray-700 transition duration-300 group-hover:text-blue-500"></i>
+            </div>
           </div>
-        </div>
-
-        <div
-          class="nivids relative flex flex-col gap-1 w-full px-4 py-3 hover:bg-[#F7F7F7] transition duration-300 cursor-pointer">
-          <p dir="ltr" class="text-[13px] text-[#536471] text-left pr-8">
-            Trending in Pakistan
-          </p>
-
-          <h4 dir="auto" class="text-[16px] font-bold leading-tight w-full text-start">
-            #فخر_قوم_ملت_فیلڈ_مارشل
-          </h4>
 
           <div
-            class="group absolute top-2 right-2 h-8 w-8 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
-            <i class="ri-more-line text-xl text-gray-700 transition duration-300 group-hover:text-blue-500"></i>
+            class="nivids flex justify-between items-start gap-2 w-full px-4 py-3 hover:bg-[#F7F7F7] transition duration-300 cursor-pointer">
+            <p class="text-[15px] text-[#1d9bf0] ">
+              Show More
+            </p>
           </div>
+
         </div>
 
-        <div
-          class="nivids relative flex flex-col gap-1 w-full px-4 py-3 hover:bg-[#F7F7F7] transition duration-300 cursor-pointer">
-          <p dir="ltr" class="text-[13px] text-[#536471] text-left pr-8">
-            Trending in Pakistan
-          </p>
 
-          <h4 dir="auto" class="text-[16px] font-bold leading-tight w-full text-start">
-            #فاشسٹ_حکومت_پنجاب
-          </h4>
+        <!-- Who to follow -->
+        <div class="todasy news flex flex-col w-95 rounded-2xl border border-[#CFD9DE] mt-5 overflow-hidden">
+
+          <div class="flex justify-between items-center w-full px-4 pt-4 pb-2">
+            <h1 class="text-[20px] font-bold">Who to follow</h1>
+          </div>
 
           <div
-            class="group absolute top-2 right-2 h-8 w-8 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
-            <i class="ri-more-line text-xl text-gray-700 transition duration-300 group-hover:text-blue-500"></i>
+            class="nivids flex items-center gap-3 w-full px-4 py-3 hover:bg-[#F7F7F7] transition duration-300 cursor-pointer">
+            <img src="cnn.jpg" alt="X user"
+              class="transition duration-300 hover:brightness-90 cursor-pointer w-12 h-12 rounded-full object-cover shrink-0" />
+
+            <div class="userinfo flex flex-col flex-1 min-w-0">
+              <div class="flex items-center gap-1">
+                <h3 class="font-bold text-[15px] leading-tight truncate hover:underline">CNN</h3>
+                <i class="ri-verified-badge-fill text-[#1D9BF0] text-lg leading-none shrink-0"></i>
+              </div>
+              <p class="text-[15px] text-[#536471] leading-tight truncate">@cnn</p>
+            </div>
+
+            <button
+              class="shrink-0 h-8 px-4 text-[15px] font-bold text-white bg-[#0F1419] rounded-full cursor-pointer hover:bg-[#272C30] transition duration-300">
+              Follow
+            </button>
           </div>
-        </div>
-
-        <div
-          class="nivids relative flex flex-col gap-1 w-full px-4 py-3 hover:bg-[#F7F7F7] transition duration-300 cursor-pointer">
-          <p dir="ltr" class="text-[13px] text-[#536471] text-left pr-8">
-            Trending in Pakistan
-          </p>
-
-          <h4 dir="auto" class="text-[16px] font-bold leading-tight w-full text-start">
-            #بلاول_پاکستان_کی_آواز
-          </h4>
 
           <div
-            class="group absolute top-2 right-2 h-8 w-8 flex items-center justify-center rounded-full cursor-pointer transition duration-300 hover:bg-blue-100">
-            <i class="ri-more-line text-xl text-gray-700 transition duration-300 group-hover:text-blue-500"></i>
+            class="nivids flex items-center gap-3 w-full px-4 py-3 hover:bg-[#F7F7F7] transition duration-300 cursor-pointer">
+            <img src="ai.jpg" alt="X user"
+              class="transition duration-300 hover:brightness-90 cursor-pointer w-12 h-12 rounded-full object-cover shrink-0" />
+
+            <div class="userinfo flex flex-col flex-1 min-w-0">
+              <div class="flex items-center gap-1">
+                <h3 class="font-bold text-[15px] leading-tight truncate hover:underline">AI</h3>
+                <i class="ri-verified-badge-fill text-[#1D9BF0] text-lg leading-none shrink-0"></i>
+              </div>
+              <p class="text-[15px] text-[#536471] leading-tight truncate">@ai</p>
+            </div>
+
+            <button
+              class="shrink-0 h-8 px-4 text-[15px] font-bold text-white bg-[#0F1419] rounded-full cursor-pointer hover:bg-[#272C30] transition duration-300">
+              Follow
+            </button>
           </div>
+
+          <div
+            class="nivids flex items-center gap-3 w-full px-4 py-3 hover:bg-[#F7F7F7] transition duration-300 cursor-pointer">
+            <img src="bbc.jpg" alt="X user"
+              class="transition duration-300 hover:brightness-90 cursor-pointer w-12 h-12 rounded-full object-cover shrink-0" />
+
+            <div class="userinfo flex flex-col flex-1 min-w-0">
+              <div class="flex items-center gap-1">
+                <h3 class="font-bold text-[15px] leading-tight truncate hover:underline">BBC</h3>
+                <i class="ri-verified-badge-fill text-[#1D9BF0] text-lg leading-none shrink-0"></i>
+              </div>
+              <p class="text-[15px] text-[#536471] leading-tight truncate">@bbc</p>
+            </div>
+
+            <button
+              class="shrink-0 h-8 px-4 text-[15px] font-bold text-white bg-[#0F1419] rounded-full cursor-pointer hover:bg-[#272C30] transition duration-300">
+              Follow
+            </button>
+          </div>
+
+          <div
+            class="nivids flex justify-between items-start gap-2 w-full px-4 py-3 hover:bg-[#F7F7F7] transition duration-300 cursor-pointer">
+            <p class="text-[15px] text-[#1d9bf0] ">
+              Show More
+            </p>
+          </div>
+
         </div>
 
-        <div
-          class="nivids flex justify-between items-start gap-2 w-full px-4 py-3 hover:bg-[#F7F7F7] transition duration-300 cursor-pointer">
-          <p class="text-[15px] text-[#1d9bf0] ">
-            Show More
-          </p>
+        <!-- Footer -->
+        <div class="footer mt-5 h-40 flex flex-col items-start gap-2 px-4 text-[11px] text-[#536471]">
+
+          <div class="endinfo flex flex-wrap items-center gap-x-3">
+            <span class="cursor-pointer hover:underline">Terms</span>
+            <span>·</span>
+            <span class="cursor-pointer hover:underline">Privacy</span>
+            <span>·</span>
+            <span class="cursor-pointer hover:underline">Cookies</span>
+            <span>·</span>
+            <span class="cursor-pointer hover:underline">Accessibility</span>
+            <span>·</span>
+          </div>
+
+          <div class="endline flex flex-wrap items-center gap-x-3">
+            <span class="cursor-pointer hover:underline">Ads Info</span>
+            <span>·</span>
+
+            <div class="flex items-center gap-1 cursor-pointer">
+              <span class="hover:underline">More</span>
+              <span class="leading-none tracking-widest">···</span>
+            </div>
+
+            <span>© 2026 X Corp.</span>
+          </div>
+
         </div>
 
       </div>
 
 
-      <!-- Who to follow -->
-      <div class="todasy news flex flex-col w-95 rounded-2xl border border-[#CFD9DE] mt-5 overflow-hidden">
-
-        <div class="flex justify-between items-center w-full px-4 pt-4 pb-2">
-          <h1 class="text-[20px] font-bold">Who to follow</h1>
-        </div>
-
-        <div
-          class="nivids flex items-center gap-3 w-full px-4 py-3 hover:bg-[#F7F7F7] transition duration-300 cursor-pointer">
-          <img src="cnn.jpg" alt="X user"
-            class="transition duration-300 hover:brightness-90 cursor-pointer w-12 h-12 rounded-full object-cover shrink-0" />
-
-          <div class="userinfo flex flex-col flex-1 min-w-0">
-            <div class="flex items-center gap-1">
-              <h3 class="font-bold text-[15px] leading-tight truncate hover:underline">CNN</h3>
-              <i class="ri-verified-badge-fill text-[#1D9BF0] text-lg leading-none shrink-0"></i>
-            </div>
-            <p class="text-[15px] text-[#536471] leading-tight truncate">@cnn</p>
-          </div>
-
-          <button
-            class="shrink-0 h-8 px-4 text-[15px] font-bold text-white bg-[#0F1419] rounded-full cursor-pointer hover:bg-[#272C30] transition duration-300">
-            Follow
-          </button>
-        </div>
-
-        <div
-          class="nivids flex items-center gap-3 w-full px-4 py-3 hover:bg-[#F7F7F7] transition duration-300 cursor-pointer">
-          <img src="ai.jpg" alt="X user"
-            class="transition duration-300 hover:brightness-90 cursor-pointer w-12 h-12 rounded-full object-cover shrink-0" />
-
-          <div class="userinfo flex flex-col flex-1 min-w-0">
-            <div class="flex items-center gap-1">
-              <h3 class="font-bold text-[15px] leading-tight truncate hover:underline">AI</h3>
-              <i class="ri-verified-badge-fill text-[#1D9BF0] text-lg leading-none shrink-0"></i>
-            </div>
-            <p class="text-[15px] text-[#536471] leading-tight truncate">@ai</p>
-          </div>
-
-          <button
-            class="shrink-0 h-8 px-4 text-[15px] font-bold text-white bg-[#0F1419] rounded-full cursor-pointer hover:bg-[#272C30] transition duration-300">
-            Follow
-          </button>
-        </div>
-
-        <div
-          class="nivids flex items-center gap-3 w-full px-4 py-3 hover:bg-[#F7F7F7] transition duration-300 cursor-pointer">
-          <img src="bbc.jpg" alt="X user"
-            class="transition duration-300 hover:brightness-90 cursor-pointer w-12 h-12 rounded-full object-cover shrink-0" />
-
-          <div class="userinfo flex flex-col flex-1 min-w-0">
-            <div class="flex items-center gap-1">
-              <h3 class="font-bold text-[15px] leading-tight truncate hover:underline">BBC</h3>
-              <i class="ri-verified-badge-fill text-[#1D9BF0] text-lg leading-none shrink-0"></i>
-            </div>
-            <p class="text-[15px] text-[#536471] leading-tight truncate">@bbc</p>
-          </div>
-
-          <button
-            class="shrink-0 h-8 px-4 text-[15px] font-bold text-white bg-[#0F1419] rounded-full cursor-pointer hover:bg-[#272C30] transition duration-300">
-            Follow
-          </button>
-        </div>
-
-        <div
-          class="nivids flex justify-between items-start gap-2 w-full px-4 py-3 hover:bg-[#F7F7F7] transition duration-300 cursor-pointer">
-          <p class="text-[15px] text-[#1d9bf0] ">
-            Show More
-          </p>
-        </div>
-
-      </div>
-
-      <!-- Footer -->
-      <div class="footer mt-5 h-40 flex flex-col items-start gap-2 px-4 text-[11px] text-[#536471]">
-
-        <div class="endinfo flex flex-wrap items-center gap-x-3">
-          <span class="cursor-pointer hover:underline">Terms</span>
-          <span>·</span>
-          <span class="cursor-pointer hover:underline">Privacy</span>
-          <span>·</span>
-          <span class="cursor-pointer hover:underline">Cookies</span>
-          <span>·</span>
-          <span class="cursor-pointer hover:underline">Accessibility</span>
-          <span>·</span>
-        </div>
-
-        <div class="endline flex flex-wrap items-center gap-x-3">
-          <span class="cursor-pointer hover:underline">Ads Info</span>
-          <span>·</span>
-
-          <div class="flex items-center gap-1 cursor-pointer">
-            <span class="hover:underline">More</span>
-            <span class="leading-none tracking-widest">···</span>
-          </div>
-
-          <span>© 2026 X Corp.</span>
-        </div>
-
-      </div>
 
     </div>
-    <!-- ================= /THIRD ================= -->
 
   </div>
-</div>
+
+
 </body>
 
 </html>
