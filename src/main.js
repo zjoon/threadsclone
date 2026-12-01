@@ -27,8 +27,7 @@ let lastY = scroller.scrollTop;
 
 scroller.addEventListener('scroll', () => {
   const y = scroller.scrollTop;
-  const isMobile = window.innerWidth < 1024; // desktop par header fixed rahe
-
+const isMobile = window.innerWidth < 704;
   if (y > lastY && y > 20) {
     // neeche scroll
     nav.classList.add('opacity-25');
