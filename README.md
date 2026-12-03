@@ -3,7 +3,7 @@
 Yeh ek fully responsive X (Twitter) ka frontend clone hai jo modern web technologies ka use karke banaya gaya hai. Isme bilkul real Twitter jaisa pixel-perfect UI, smooth animations, aur custom designs hain.
 
 ## 🔗 Live Demo
-👉 **[Yahan apna Vercel Live Link daalein]**
+👉 **[https://xclone-sand.vercel.app/]**
 
 ## ✨ Features
 - **Fully Responsive:** Mobile par bottom navbar aur desktop par sidebar.
