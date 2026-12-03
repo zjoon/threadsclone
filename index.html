@@ -78,6 +78,29 @@
     .third { display: none !important; }
   }
 </style>
+
+<style>
+  /* Tablet / foldable / lambi screen: nav + feed ek group, center mein */
+  @media (min-width: 704px) and (max-width: 999px) and (min-height: 501px) {
+
+    /* group ki width = nav 88px + feed 560px = 648px */
+    .firstdiv {
+      left: max(0px, calc((100vw - 648px) / 2)) !important;
+    }
+
+    .pill-scrollbar > div {
+      margin-left: calc(max(0px, (100vw - 648px) / 2) + 88px) !important;
+    }
+    
+  }
+</style>
+<style>
+  /* Computer jaisi kam height par sirf zaroori items */
+  @media (min-width: 1280px) and (max-height: 799px) {
+    .extra-item { display: none !important; }
+  }
+</style>
+
 </head>
 
 <body>
@@ -86,7 +109,7 @@
   <div
     class="pointer-events-none min-[704px]:pointer-events-auto fixed top-0 left-0 h-screen z-50 x-scrollbar flex flex-col pl-2 min-[704px]:pl-0 xl:pl-10 pr-2 min-[704px]:pr-0 xl:pr-2 w-20 min-[704px]:w-22 xl:w-80 min-[704px]:items-center xl:items-stretch pt-0.5 xl:pt-4  min-[704px]:z-10 overflow-y-scroll overflow-x-hidden firstdiv">
 
-    <nav class="min-[704px]:min-h-[calc(100vh+1px)] min-[704px]:flex min-[704px]:flex-col">
+    <nav class="min-[704px]:min-h-full min-[704px]:flex min-[704px]:flex-col">
       <div
         class="x hidden min-[704px]:block h-13 min-[704px]:w-13 p-2 transition duration-300 cursor-pointer rounded-full hover:bg-gray-200">
         <img src="logo.png" alt="X Logo" class="w-9 h-9" />
@@ -141,22 +164,22 @@
 
 
         <li
-          class="hidden min-[704px]:flex items-center justify-center xl:block w-12 xl:w-40 p-2 transition duration-300 rounded-full hover:bg-gray-200 h-13">
+          class="hidden min-[704px]:flex extra-item items-center justify-center xl:block w-12 xl:w-40 p-2 transition duration-300 rounded-full hover:bg-gray-200 h-13">
           <i class="text-3xl ri-history-line"></i>
           <span class="hidden xl:inline">&nbsp; &nbsp;History</span>
         </li>
         <li
-          class="hidden min-[704px]:flex items-center justify-center xl:block w-12 xl:w-55 p-2 transition duration-300 rounded-full hover:bg-gray-200 h-13">
+          class="hidden min-[704px]:flex extra-item items-center justify-center xl:block w-12 xl:w-55 p-2 transition duration-300 rounded-full hover:bg-gray-200 h-13">
           <i class="text-3xl ri-rocket-line"></i>
           <span class="hidden xl:inline">&nbsp; &nbsp;Creator Studio</span>
         </li>
         <li
-          class="hidden min-[704px]:flex items-center justify-center xl:block w-12 xl:w-40 p-2 transition duration-300 rounded-full hover:bg-gray-200 h-13">
+          class="hidden min-[704px]:flex extra-item items-center justify-center xl:block w-12 xl:w-40 p-2 transition duration-300 rounded-full hover:bg-gray-200 h-13">
           <i class="text-3xl ri-verified-badge-line"></i>
           <span class="hidden xl:inline">&nbsp; &nbsp;Premium</span>
         </li>
         <li
-          class="hidden min-[704px]:flex items-center justify-center xl:block w-12 xl:w-40 p-2 transition duration-300 rounded-full hover:bg-gray-200 h-13">
+          class="hidden min-[704px]:flex extra-item items-center justify-center xl:block w-12 xl:w-40 p-2 transition duration-300 rounded-full hover:bg-gray-200 h-13">
           <i class="text-3xl ri-user-line"></i>
           <span class="hidden xl:inline">&nbsp; &nbsp;Profile</span>
         </li>

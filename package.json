@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "dev": "concurrently --kill-others \"nodemon app.js\" \"vite\""
+   "dev": "concurrently --kill-others \"nodemon app.js\" \"vite --host\""
   },
   "keywords": [],
   "type": "module",
